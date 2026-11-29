@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 2,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day02-line001.mp3",
+   "sentence_id": "fr-b1-day02-s01",
+   "fr": "Il faut que je parte maintenant.",
+   "ar": "لازم أمشي دلوقتي",
+   "bytes": 12864
+  },
+  {
+   "line": 2,
+   "file": "day02-line002.mp3",
+   "sentence_id": "fr-b1-day02-s02",
+   "fr": "Je veux que tu viennes avec nous.",
+   "ar": "عايزك تيجي معانا",
+   "bytes": 15168
+  },
+  {
+   "line": 3,
+   "file": "day02-line003.mp3",
+   "sentence_id": "fr-b1-day02-s03",
+   "fr": "Il est important que vous soyez à l'heure.",
+   "ar": "مهم إنكم تكونوا في الميعاد",
+   "bytes": 22464
+  },
+  {
+   "line": 4,
+   "file": "day02-line004.mp3",
+   "sentence_id": "fr-b1-day02-s04",
+   "fr": "Je suis content que tu aies réussi.",
+   "ar": "مبسوط إنك نجحت",
+   "bytes": 15168
+  },
+  {
+   "line": 5,
+   "file": "day02-line005.mp3",
+   "sentence_id": "fr-b1-day02-s05",
+   "fr": "Il vaut mieux que nous attendions.",
+   "ar": "الأحسن إننا نستنى",
+   "bytes": 18048
+  },
+  {
+   "line": 6,
+   "file": "day02-line006.mp3",
+   "sentence_id": "fr-b1-day02-s06",
+   "fr": "Elle a peur que ce soit trop tard.",
+   "ar": "خايفة إن الوقت يكون فات",
+   "bytes": 16512
+  },
+  {
+   "line": 7,
+   "file": "day02-line007.mp3",
+   "sentence_id": "fr-b1-day02-s07",
+   "fr": "Je doute qu'il vienne ce soir.",
+   "ar": "شاكك إنه يجي الليلة",
+   "bytes": 16704
+  },
+  {
+   "line": 8,
+   "file": "day02-line008.mp3",
+   "sentence_id": "fr-b1-day02-s08",
+   "fr": "Bien qu'il pleuve, nous sortons.",
+   "ar": "رغم إنها بتمطر، هنخرج",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day02-line009.mp3",
+   "sentence_id": "fr-b1-day02-s09",
+   "fr": "Il faut que tu fasses tes devoirs avant de jouer.",
+   "ar": "لازم تعمل واجبك قبل ما تلعب",
+   "bytes": 22464
+  },
+  {
+   "line": 10,
+   "file": "day02-line010.mp3",
+   "sentence_id": "fr-b1-day02-s10",
+   "fr": "Je ne pense pas qu'il ait raison.",
+   "ar": "مش شايف إنه معاه حق",
+   "bytes": 15168
+  }
+ ]
+}
