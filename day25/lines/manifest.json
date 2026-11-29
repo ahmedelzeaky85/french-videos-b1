@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 25,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day25-line001.mp3",
+   "sentence_id": "fr-b1-day25-s01",
+   "fr": "Il y a une exposition intéressante au musée.",
+   "ar": "في معرض مهم في المتحف",
+   "bytes": 21888
+  },
+  {
+   "line": 2,
+   "file": "day25-line002.mp3",
+   "sentence_id": "fr-b1-day25-s02",
+   "fr": "Je voudrais deux places pour le concert.",
+   "ar": "عايز تذكرتين للحفلة",
+   "bytes": 19008
+  },
+  {
+   "line": 3,
+   "file": "day25-line003.mp3",
+   "sentence_id": "fr-b1-day25-s03",
+   "fr": "La pièce commence à vingt heures.",
+   "ar": "المسرحية بتبدأ الساعة تمانية",
+   "bytes": 16128
+  },
+  {
+   "line": 4,
+   "file": "day25-line004.mp3",
+   "sentence_id": "fr-b1-day25-s04",
+   "fr": "Ce roman a reçu un prix littéraire.",
+   "ar": "الرواية دي خدت جايزة أدبية",
+   "bytes": 22272
+  },
+  {
+   "line": 5,
+   "file": "day25-line005.mp3",
+   "sentence_id": "fr-b1-day25-s05",
+   "fr": "Le spectacle était vraiment émouvant.",
+   "ar": "العرض كان مؤثر جداً",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day25-line006.mp3",
+   "sentence_id": "fr-b1-day25-s06",
+   "fr": "Tu as lu la critique de ce film ?",
+   "ar": "قريت نقد الفيلم ده؟",
+   "bytes": 16512
+  },
+  {
+   "line": 7,
+   "file": "day25-line007.mp3",
+   "sentence_id": "fr-b1-day25-s07",
+   "fr": "J'adore le cinéma français.",
+   "ar": "بحب السينما الفرنسية",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day25-line008.mp3",
+   "sentence_id": "fr-b1-day25-s08",
+   "fr": "L'entrée est gratuite le dimanche.",
+   "ar": "الدخول مجاني يوم الأحد",
+   "bytes": 16512
+  },
+  {
+   "line": 9,
+   "file": "day25-line009.mp3",
+   "sentence_id": "fr-b1-day25-s09",
+   "fr": "Nous avons visité le château en famille.",
+   "ar": "زرنا القصر مع العيلة",
+   "bytes": 22848
+  },
+  {
+   "line": 10,
+   "file": "day25-line010.mp3",
+   "sentence_id": "fr-b1-day25-s10",
+   "fr": "Ce chanteur est connu dans le monde entier.",
+   "ar": "المطرب ده مشهور في العالم كله",
+   "bytes": 21888
+  }
+ ]
+}

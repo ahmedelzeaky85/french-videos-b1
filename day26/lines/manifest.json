@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 26,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day26-line001.mp3",
+   "sentence_id": "fr-b1-day26-s01",
+   "fr": "Je prépare un examen important.",
+   "ar": "بحضر لامتحان مهم",
+   "bytes": 20928
+  },
+  {
+   "line": 2,
+   "file": "day26-line002.mp3",
+   "sentence_id": "fr-b1-day26-s02",
+   "fr": "Elle étudie la médecine à l'université.",
+   "ar": "بتدرس طب في الجامعة",
+   "bytes": 21504
+  },
+  {
+   "line": 3,
+   "file": "day26-line003.mp3",
+   "sentence_id": "fr-b1-day26-s03",
+   "fr": "Le cours commence à huit heures.",
+   "ar": "المحاضرة بتبدأ الساعة تمانية",
+   "bytes": 16704
+  },
+  {
+   "line": 4,
+   "file": "day26-line004.mp3",
+   "sentence_id": "fr-b1-day26-s04",
+   "fr": "J'ai rendu mon devoir en retard.",
+   "ar": "سلمت الواجب متأخر",
+   "bytes": 18432
+  },
+  {
+   "line": 5,
+   "file": "day26-line005.mp3",
+   "sentence_id": "fr-b1-day26-s05",
+   "fr": "Il a obtenu son diplôme avec mention.",
+   "ar": "خد الشهادة بتقدير",
+   "bytes": 21312
+  },
+  {
+   "line": 6,
+   "file": "day26-line006.mp3",
+   "sentence_id": "fr-b1-day26-s06",
+   "fr": "Nous travaillons en groupe sur un projet.",
+   "ar": "بنشتغل في مجموعة على مشروع",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day26-line007.mp3",
+   "sentence_id": "fr-b1-day26-s07",
+   "fr": "Le professeur nous a donné beaucoup de devoirs.",
+   "ar": "المدرس إدانا واجبات كتير",
+   "bytes": 24768
+  },
+  {
+   "line": 8,
+   "file": "day26-line008.mp3",
+   "sentence_id": "fr-b1-day26-s08",
+   "fr": "Je révise tous les soirs à la bibliothèque.",
+   "ar": "بذاكر كل ليلة في المكتبة",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day26-line009.mp3",
+   "sentence_id": "fr-b1-day26-s09",
+   "fr": "Elle a échoué à l'examen, mais elle réessaiera.",
+   "ar": "سقطت في الامتحان، بس هتحاول تاني",
+   "bytes": 24384
+  },
+  {
+   "line": 10,
+   "file": "day26-line010.mp3",
+   "sentence_id": "fr-b1-day26-s10",
+   "fr": "Il cherche une bourse pour étudier à l'étranger.",
+   "ar": "بيدور على منحة يدرس بيها برة",
+   "bytes": 23808
+  }
+ ]
+}

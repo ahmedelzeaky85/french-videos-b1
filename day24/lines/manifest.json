@@ -1,0 +1,216 @@
+{
+ "level": "b1",
+ "day": 24,
+ "count": 26,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day24-line001.mp3",
+   "sentence_id": "fr-b1-day24-s01",
+   "fr": "Allô, bonjour, je vous appelle au sujet de mon compte.",
+   "ar": "ألو، صباح الخير، بكلمكم بخصوص حسابي",
+   "bytes": 29952
+  },
+  {
+   "line": 2,
+   "file": "day24-line002.mp3",
+   "sentence_id": "fr-b1-day24-s02",
+   "fr": "Bonjour madame. Quel est le problème ?",
+   "ar": "صباح الخير يا فندم. إيه المشكلة؟",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day24-line003.mp3",
+   "sentence_id": "fr-b1-day24-s03",
+   "fr": "Ma carte a été bloquée hier au distributeur.",
+   "ar": "الكارت اتوقف امبارح في الماكينة",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day24-line004.mp3",
+   "sentence_id": "fr-b1-day24-s04",
+   "fr": "Je vais vérifier votre dossier. Pouvez-vous me donner votre nom ?",
+   "ar": "هراجع ملفك. ممكن اسمك؟",
+   "bytes": 30528
+  },
+  {
+   "line": 5,
+   "file": "day24-line005.mp3",
+   "sentence_id": "fr-b1-day24-s05",
+   "fr": "Sara Martin, et mon numéro de compte est le quatre-vingt-sept.",
+   "ar": "سارة مارتن، ورقم حسابي سبعة وتمانين",
+   "bytes": 36288
+  },
+  {
+   "line": 6,
+   "file": "day24-line006.mp3",
+   "sentence_id": "fr-b1-day24-s06",
+   "fr": "Merci. Je vois qu'il y a eu trois essais avec un mauvais code.",
+   "ar": "شكراً. شايف إن كان في تلات محاولات بكود غلط",
+   "bytes": 37824
+  },
+  {
+   "line": 7,
+   "file": "day24-line007.mp3",
+   "sentence_id": "fr-b1-day24-s07",
+   "fr": "Oui, j'avais oublié mon code.",
+   "ar": "أيوه، كنت نسيت الكود",
+   "bytes": 18432
+  },
+  {
+   "line": 8,
+   "file": "day24-line008.mp3",
+   "sentence_id": "fr-b1-day24-s08",
+   "fr": "Ne vous inquiétez pas, nous pouvons débloquer la carte.",
+   "ar": "ماتقلقيش، نقدر نفك الكارت",
+   "bytes": 24192
+  },
+  {
+   "line": 9,
+   "file": "day24-line009.mp3",
+   "sentence_id": "fr-b1-day24-s09",
+   "fr": "Il faut que je vienne à l'agence ?",
+   "ar": "لازم أجي الفرع؟",
+   "bytes": 13824
+  },
+  {
+   "line": 10,
+   "file": "day24-line010.mp3",
+   "sentence_id": "fr-b1-day24-s10",
+   "fr": "Non, mais il faut que vous confirmiez votre identité.",
+   "ar": "لأ، بس لازم تأكدي هويتك",
+   "bytes": 25728
+  },
+  {
+   "line": 11,
+   "file": "day24-line011.mp3",
+   "sentence_id": "fr-b1-day24-s11",
+   "fr": "Bien sûr. Que dois-je faire ?",
+   "ar": "طبعاً. أعمل إيه؟",
+   "bytes": 17472
+  },
+  {
+   "line": 12,
+   "file": "day24-line012.mp3",
+   "sentence_id": "fr-b1-day24-s12",
+   "fr": "Je vous envoie un code par message, vous me le donnez.",
+   "ar": "هبعتلك كود برسالة وإنتي تقوليهولي",
+   "bytes": 27264
+  },
+  {
+   "line": 13,
+   "file": "day24-line013.mp3",
+   "sentence_id": "fr-b1-day24-s13",
+   "fr": "Je l'ai reçu : quatre, un, neuf, deux.",
+   "ar": "وصلني: أربعة، واحد، تسعة، اتنين",
+   "bytes": 35328
+  },
+  {
+   "line": 14,
+   "file": "day24-line014.mp3",
+   "sentence_id": "fr-b1-day24-s14",
+   "fr": "Parfait. Votre carte sera débloquée dans une heure.",
+   "ar": "تمام. كارتك هيتفك خلال ساعة",
+   "bytes": 24192
+  },
+  {
+   "line": 15,
+   "file": "day24-line015.mp3",
+   "sentence_id": "fr-b1-day24-s15",
+   "fr": "Et les frais de dossier, il y en a ?",
+   "ar": "وفي مصاريف ملف؟",
+   "bytes": 16512
+  },
+  {
+   "line": 16,
+   "file": "day24-line016.mp3",
+   "sentence_id": "fr-b1-day24-s16",
+   "fr": "Non, c'est gratuit cette fois.",
+   "ar": "لأ، مجاني المرة دي",
+   "bytes": 15552
+  },
+  {
+   "line": 17,
+   "file": "day24-line017.mp3",
+   "sentence_id": "fr-b1-day24-s17",
+   "fr": "Je voudrais aussi faire un virement à ma sœur.",
+   "ar": "كمان عايزة أحول مبلغ لأختي",
+   "bytes": 20544
+  },
+  {
+   "line": 18,
+   "file": "day24-line018.mp3",
+   "sentence_id": "fr-b1-day24-s18",
+   "fr": "Vous pouvez le faire depuis l'application.",
+   "ar": "تقدري تعمليه من التطبيق",
+   "bytes": 17088
+  },
+  {
+   "line": 19,
+   "file": "day24-line019.mp3",
+   "sentence_id": "fr-b1-day24-s19",
+   "fr": "Elle m'a dit que le virement était gratuit.",
+   "ar": "قالتلي إن التحويل مجاني",
+   "bytes": 20928
+  },
+  {
+   "line": 20,
+   "file": "day24-line020.mp3",
+   "sentence_id": "fr-b1-day24-s20",
+   "fr": "Oui, si c'est dans le même pays.",
+   "ar": "أيوه، لو في نفس البلد",
+   "bytes": 18432
+  },
+  {
+   "line": 21,
+   "file": "day24-line021.mp3",
+   "sentence_id": "fr-b1-day24-s21",
+   "fr": "D'accord. Je fais des économies pour partir en voyage.",
+   "ar": "ماشي. بوفر عشان أسافر",
+   "bytes": 30144
+  },
+  {
+   "line": 22,
+   "file": "day24-line022.mp3",
+   "sentence_id": "fr-b1-day24-s22",
+   "fr": "Je vous conseille d'ouvrir un compte d'épargne.",
+   "ar": "أنصحك تفتحي حساب توفير",
+   "bytes": 22272
+  },
+  {
+   "line": 23,
+   "file": "day24-line023.mp3",
+   "sentence_id": "fr-b1-day24-s23",
+   "fr": "Avec quel taux ?",
+   "ar": "بأي فايدة؟",
+   "bytes": 11712
+  },
+  {
+   "line": 24,
+   "file": "day24-line024.mp3",
+   "sentence_id": "fr-b1-day24-s24",
+   "fr": "Deux pour cent par an, c'est assez correct.",
+   "ar": "اتنين في المية في السنة، معقول",
+   "bytes": 21312
+  },
+  {
+   "line": 25,
+   "file": "day24-line025.mp3",
+   "sentence_id": "fr-b1-day24-s25",
+   "fr": "Je vais y réfléchir. Merci pour votre aide.",
+   "ar": "هفكر فيه. شكراً على مساعدتكم",
+   "bytes": 26688
+  },
+  {
+   "line": 26,
+   "file": "day24-line026.mp3",
+   "sentence_id": "fr-b1-day24-s26",
+   "fr": "Avec plaisir. Bonne journée, madame !",
+   "ar": "بكل سرور. يوم سعيد يا فندم!",
+   "bytes": 20544
+  }
+ ]
+}
