@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 23,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day23-line001.mp3",
+   "sentence_id": "fr-b1-day23-s01",
+   "fr": "Je dois renouveler mon passeport.",
+   "ar": "لازم أجدد جواز سفري",
+   "bytes": 18048
+  },
+  {
+   "line": 2,
+   "file": "day23-line002.mp3",
+   "sentence_id": "fr-b1-day23-s02",
+   "fr": "Il faut remplir ce formulaire.",
+   "ar": "لازم تملا الاستمارة دي",
+   "bytes": 16704
+  },
+  {
+   "line": 3,
+   "file": "day23-line003.mp3",
+   "sentence_id": "fr-b1-day23-s03",
+   "fr": "Quels documents faut-il apporter ?",
+   "ar": "إيه الورق اللي لازم أجيبه؟",
+   "bytes": 19392
+  },
+  {
+   "line": 4,
+   "file": "day23-line004.mp3",
+   "sentence_id": "fr-b1-day23-s04",
+   "fr": "Prenez un numéro et attendez votre tour.",
+   "ar": "خد رقم واستنى دورك",
+   "bytes": 25152
+  },
+  {
+   "line": 5,
+   "file": "day23-line005.mp3",
+   "sentence_id": "fr-b1-day23-s05",
+   "fr": "Le bureau ferme à dix-sept heures.",
+   "ar": "المكتب بيقفل الساعة خمسة",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day23-line006.mp3",
+   "sentence_id": "fr-b1-day23-s06",
+   "fr": "J'ai besoin d'un justificatif de domicile.",
+   "ar": "محتاج إثبات سكن",
+   "bytes": 26304
+  },
+  {
+   "line": 7,
+   "file": "day23-line007.mp3",
+   "sentence_id": "fr-b1-day23-s07",
+   "fr": "Votre dossier est incomplet.",
+   "ar": "ملفك ناقص",
+   "bytes": 19392
+  },
+  {
+   "line": 8,
+   "file": "day23-line008.mp3",
+   "sentence_id": "fr-b1-day23-s08",
+   "fr": "Je voudrais prendre rendez-vous à la mairie.",
+   "ar": "عايز آخد ميعاد في البلدية",
+   "bytes": 22272
+  },
+  {
+   "line": 9,
+   "file": "day23-line009.mp3",
+   "sentence_id": "fr-b1-day23-s09",
+   "fr": "Signez ici, s'il vous plaît.",
+   "ar": "وقع هنا لو سمحت",
+   "bytes": 16704
+  },
+  {
+   "line": 10,
+   "file": "day23-line010.mp3",
+   "sentence_id": "fr-b1-day23-s10",
+   "fr": "Vous recevrez une réponse par courrier.",
+   "ar": "هيجيلك رد بالبريد",
+   "bytes": 18432
+  }
+ ]
+}

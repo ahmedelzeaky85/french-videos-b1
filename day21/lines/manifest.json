@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 21,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day21-line001.mp3",
+   "sentence_id": "fr-b1-day21-s01",
+   "fr": "Nous devons protéger la planète.",
+   "ar": "لازم نحمي الكوكب",
+   "bytes": 18432
+  },
+  {
+   "line": 2,
+   "file": "day21-line002.mp3",
+   "sentence_id": "fr-b1-day21-s02",
+   "fr": "Il faut trier les déchets.",
+   "ar": "لازم نفرز الزبالة",
+   "bytes": 14208
+  },
+  {
+   "line": 3,
+   "file": "day21-line003.mp3",
+   "sentence_id": "fr-b1-day21-s03",
+   "fr": "La pollution augmente dans les grandes villes.",
+   "ar": "التلوث بيزيد في المدن الكبيرة",
+   "bytes": 23424
+  },
+  {
+   "line": 4,
+   "file": "day21-line004.mp3",
+   "sentence_id": "fr-b1-day21-s04",
+   "fr": "Je prends le vélo pour réduire mon empreinte carbone.",
+   "ar": "باخد العجلة عشان أقلل بصمتي الكربونية",
+   "bytes": 25152
+  },
+  {
+   "line": 5,
+   "file": "day21-line005.mp3",
+   "sentence_id": "fr-b1-day21-s05",
+   "fr": "Les glaciers fondent à cause du réchauffement climatique.",
+   "ar": "الأنهار الجليدية بتدوب بسبب الاحتباس الحراري",
+   "bytes": 28224
+  },
+  {
+   "line": 6,
+   "file": "day21-line006.mp3",
+   "sentence_id": "fr-b1-day21-s06",
+   "fr": "Utilisons plus les énergies renouvelables.",
+   "ar": "نستخدم الطاقة المتجددة أكتر",
+   "bytes": 24768
+  },
+  {
+   "line": 7,
+   "file": "day21-line007.mp3",
+   "sentence_id": "fr-b1-day21-s07",
+   "fr": "Ne gaspillez pas l'eau.",
+   "ar": "ماتضيعوش المية",
+   "bytes": 13248
+  },
+  {
+   "line": 8,
+   "file": "day21-line008.mp3",
+   "sentence_id": "fr-b1-day21-s08",
+   "fr": "Beaucoup d'espèces sont en danger.",
+   "ar": "كتير من الأنواع في خطر",
+   "bytes": 19968
+  },
+  {
+   "line": 9,
+   "file": "day21-line009.mp3",
+   "sentence_id": "fr-b1-day21-s09",
+   "fr": "Planter des arbres aide à lutter contre la pollution.",
+   "ar": "زراعة الشجر بتساعد في مكافحة التلوث",
+   "bytes": 24192
+  },
+  {
+   "line": 10,
+   "file": "day21-line010.mp3",
+   "sentence_id": "fr-b1-day21-s10",
+   "fr": "Chacun peut faire un petit geste.",
+   "ar": "كل واحد يقدر يعمل حاجة صغيرة",
+   "bytes": 16512
+  }
+ ]
+}

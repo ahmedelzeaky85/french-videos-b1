@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 22,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day22-line001.mp3",
+   "sentence_id": "fr-b1-day22-s01",
+   "fr": "J'ai lu cette information sur un site fiable.",
+   "ar": "قريت المعلومة دي على موقع موثوق",
+   "bytes": 22848
+  },
+  {
+   "line": 2,
+   "file": "day22-line002.mp3",
+   "sentence_id": "fr-b1-day22-s02",
+   "fr": "Les réseaux sociaux prennent beaucoup de temps.",
+   "ar": "السوشيال ميديا بتاخد وقت كتير",
+   "bytes": 22272
+  },
+  {
+   "line": 3,
+   "file": "day22-line003.mp3",
+   "sentence_id": "fr-b1-day22-s03",
+   "fr": "Méfiez-vous des fausses nouvelles.",
+   "ar": "خلي بالك من الأخبار الكدابة",
+   "bytes": 17664
+  },
+  {
+   "line": 4,
+   "file": "day22-line004.mp3",
+   "sentence_id": "fr-b1-day22-s04",
+   "fr": "Elle regarde le journal télévisé tous les soirs.",
+   "ar": "بتتفرج على نشرة الأخبار كل ليلة",
+   "bytes": 24192
+  },
+  {
+   "line": 5,
+   "file": "day22-line005.mp3",
+   "sentence_id": "fr-b1-day22-s05",
+   "fr": "Cet article a fait beaucoup de bruit.",
+   "ar": "المقال ده عمل ضجة كبيرة",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day22-line006.mp3",
+   "sentence_id": "fr-b1-day22-s06",
+   "fr": "Je me suis abonné à sa chaîne.",
+   "ar": "اشتركت في قناته",
+   "bytes": 16704
+  },
+  {
+   "line": 7,
+   "file": "day22-line007.mp3",
+   "sentence_id": "fr-b1-day22-s07",
+   "fr": "Je télécharge l'application gratuitement.",
+   "ar": "بنزل التطبيق مجاناً",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day22-line008.mp3",
+   "sentence_id": "fr-b1-day22-s08",
+   "fr": "Il passe des heures devant son écran.",
+   "ar": "بيقعد ساعات قدام الشاشة",
+   "bytes": 19008
+  },
+  {
+   "line": 9,
+   "file": "day22-line009.mp3",
+   "sentence_id": "fr-b1-day22-s09",
+   "fr": "Peux-tu partager le lien avec moi ?",
+   "ar": "ممكن تبعتلي اللينك؟",
+   "bytes": 17088
+  },
+  {
+   "line": 10,
+   "file": "day22-line010.mp3",
+   "sentence_id": "fr-b1-day22-s10",
+   "fr": "Les médias influencent notre opinion.",
+   "ar": "الإعلام بيأثر على رأينا",
+   "bytes": 20928
+  }
+ ]
+}
