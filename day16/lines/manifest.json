@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 16,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "fr-b1-day16-s01",
+   "fr": "D'abord, je voudrais expliquer mon point de vue.",
+   "ar": "الأول عايز أشرح وجهة نظري",
+   "bytes": 23232
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "fr-b1-day16-s02",
+   "fr": "Certes, c'est cher, mais la qualité est bonne.",
+   "ar": "صحيح غالي، بس الجودة كويسة",
+   "bytes": 25152
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "fr-b1-day16-s03",
+   "fr": "Je suis tout à fait d'accord avec vous.",
+   "ar": "موافق معاكم تماماً",
+   "bytes": 19584
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "fr-b1-day16-s04",
+   "fr": "Ce n'est pas si simple que ça.",
+   "ar": "مش بالبساطة دي",
+   "bytes": 16128
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "fr-b1-day16-s05",
+   "fr": "Il faut aussi tenir compte des risques.",
+   "ar": "لازم ناخد المخاطر في الاعتبار كمان",
+   "bytes": 18432
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "fr-b1-day16-s06",
+   "fr": "Par exemple, regardez ce qui s'est passé l'an dernier.",
+   "ar": "مثلاً بصوا اللي حصل السنة اللي فاتت",
+   "bytes": 23808
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "fr-b1-day16-s07",
+   "fr": "D'un côté c'est pratique, de l'autre c'est dangereux.",
+   "ar": "من ناحية عملي، ومن ناحية خطر",
+   "bytes": 28032
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "fr-b1-day16-s08",
+   "fr": "En conclusion, je pense qu'il faut agir vite.",
+   "ar": "في الختام أعتقد لازم نتصرف بسرعة",
+   "bytes": 25152
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "fr-b1-day16-s09",
+   "fr": "Vous avez raison sur ce point.",
+   "ar": "معاكم حق في النقطة دي",
+   "bytes": 14784
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "fr-b1-day16-s10",
+   "fr": "Permettez-moi de ne pas partager votre avis.",
+   "ar": "اسمحولي مش هشارككم الرأي",
+   "bytes": 25728
+  }
+ ]
+}

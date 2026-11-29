@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 17,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day17-line001.mp3",
+   "sentence_id": "fr-b1-day17-s01",
+   "fr": "Je vous remercie de m'avoir reçu.",
+   "ar": "شكراً إنكم قابلتوني",
+   "bytes": 14208
+  },
+  {
+   "line": 2,
+   "file": "day17-line002.mp3",
+   "sentence_id": "fr-b1-day17-s02",
+   "fr": "J'ai cinq ans d'expérience dans la vente.",
+   "ar": "عندي خمس سنين خبرة في المبيعات",
+   "bytes": 19584
+  },
+  {
+   "line": 3,
+   "file": "day17-line003.mp3",
+   "sentence_id": "fr-b1-day17-s03",
+   "fr": "Mon point fort, c'est le travail en équipe.",
+   "ar": "نقطة قوتي هي الشغل الجماعي",
+   "bytes": 22272
+  },
+  {
+   "line": 4,
+   "file": "day17-line004.mp3",
+   "sentence_id": "fr-b1-day17-s04",
+   "fr": "Pourquoi voulez-vous travailler chez nous ?",
+   "ar": "ليه عايز تشتغل عندنا؟",
+   "bytes": 16512
+  },
+  {
+   "line": 5,
+   "file": "day17-line005.mp3",
+   "sentence_id": "fr-b1-day17-s05",
+   "fr": "Je suis disponible à partir du mois prochain.",
+   "ar": "متاح من الشهر الجاي",
+   "bytes": 23808
+  },
+  {
+   "line": 6,
+   "file": "day17-line006.mp3",
+   "sentence_id": "fr-b1-day17-s06",
+   "fr": "Quel est le salaire proposé ?",
+   "ar": "إيه المرتب المعروض؟",
+   "bytes": 14784
+  },
+  {
+   "line": 7,
+   "file": "day17-line007.mp3",
+   "sentence_id": "fr-b1-day17-s07",
+   "fr": "J'ai géré une équipe de dix personnes.",
+   "ar": "أدرت فريق من عشرة أشخاص",
+   "bytes": 22464
+  },
+  {
+   "line": 8,
+   "file": "day17-line008.mp3",
+   "sentence_id": "fr-b1-day17-s08",
+   "fr": "Je maîtrise l'anglais et l'arabe.",
+   "ar": "بتقن الإنجليزي والعربي",
+   "bytes": 19968
+  },
+  {
+   "line": 9,
+   "file": "day17-line009.mp3",
+   "sentence_id": "fr-b1-day17-s09",
+   "fr": "Je vous enverrai mon CV par mail.",
+   "ar": "هبعتلكم سيرتي الذاتية بالإيميل",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day17-line010.mp3",
+   "sentence_id": "fr-b1-day17-s10",
+   "fr": "Nous vous répondrons dans une semaine.",
+   "ar": "هنرد عليك خلال أسبوع",
+   "bytes": 18432
+  }
+ ]
+}
