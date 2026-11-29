@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 5,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day05-line001.mp3",
+   "sentence_id": "fr-b1-day05-s01",
+   "fr": "Quand je suis arrivé, il était déjà parti.",
+   "ar": "لما وصلت كان هو مشي بالفعل",
+   "bytes": 20352
+  },
+  {
+   "line": 2,
+   "file": "day05-line002.mp3",
+   "sentence_id": "fr-b1-day05-s02",
+   "fr": "J'avais déjà mangé quand tu as appelé.",
+   "ar": "كنت أكلت خلاص لما اتصلت",
+   "bytes": 18048
+  },
+  {
+   "line": 3,
+   "file": "day05-line003.mp3",
+   "sentence_id": "fr-b1-day05-s03",
+   "fr": "Elle n'avait jamais vu la mer avant ce voyage.",
+   "ar": "ماكانتش شافت البحر قبل الرحلة دي",
+   "bytes": 25344
+  },
+  {
+   "line": 4,
+   "file": "day05-line004.mp3",
+   "sentence_id": "fr-b1-day05-s04",
+   "fr": "Nous avions fini le travail avant midi.",
+   "ar": "كنا خلصنا الشغل قبل الضهر",
+   "bytes": 22272
+  },
+  {
+   "line": 5,
+   "file": "day05-line005.mp3",
+   "sentence_id": "fr-b1-day05-s05",
+   "fr": "Il m'a dit qu'il avait perdu ses clés.",
+   "ar": "قالي إنه ضيّع مفاتيحه",
+   "bytes": 17088
+  },
+  {
+   "line": 6,
+   "file": "day05-line006.mp3",
+   "sentence_id": "fr-b1-day05-s06",
+   "fr": "Tu avais oublié ton portefeuille chez moi.",
+   "ar": "كنت نسيت محفظتك عندي",
+   "bytes": 17664
+  },
+  {
+   "line": 7,
+   "file": "day05-line007.mp3",
+   "sentence_id": "fr-b1-day05-s07",
+   "fr": "Ils étaient partis avant la fin du film.",
+   "ar": "كانوا مشيوا قبل ما الفيلم يخلص",
+   "bytes": 20928
+  },
+  {
+   "line": 8,
+   "file": "day05-line008.mp3",
+   "sentence_id": "fr-b1-day05-s08",
+   "fr": "Je ne savais pas que tu étais malade.",
+   "ar": "ماكنتش أعرف إنك كنت عيان",
+   "bytes": 19584
+  },
+  {
+   "line": 9,
+   "file": "day05-line009.mp3",
+   "sentence_id": "fr-b1-day05-s09",
+   "fr": "Après qu'il avait mangé, il est sorti.",
+   "ar": "بعد ما كان أكل، خرج",
+   "bytes": 20352
+  },
+  {
+   "line": 10,
+   "file": "day05-line010.mp3",
+   "sentence_id": "fr-b1-day05-s10",
+   "fr": "Elle était fatiguée parce qu'elle avait mal dormi.",
+   "ar": "كانت تعبانة لأنها نامت وحش",
+   "bytes": 24384
+  }
+ ]
+}

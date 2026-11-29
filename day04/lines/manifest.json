@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 4,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day04-line001.mp3",
+   "sentence_id": "fr-b1-day04-s01",
+   "fr": "Le livre dont je te parle est sur la table.",
+   "ar": "الكتاب اللي بكلمك عنه على الترابيزة",
+   "bytes": 23232
+  },
+  {
+   "line": 2,
+   "file": "day04-line002.mp3",
+   "sentence_id": "fr-b1-day04-s02",
+   "fr": "C'est la ville où je suis né.",
+   "ar": "دي المدينة اللي اتولدت فيها",
+   "bytes": 14784
+  },
+  {
+   "line": 3,
+   "file": "day04-line003.mp3",
+   "sentence_id": "fr-b1-day04-s03",
+   "fr": "Voici le collègue dont j'ai besoin.",
+   "ar": "ده الزميل اللي محتاجه",
+   "bytes": 18432
+  },
+  {
+   "line": 4,
+   "file": "day04-line004.mp3",
+   "sentence_id": "fr-b1-day04-s04",
+   "fr": "Le jour où il est parti, il pleuvait.",
+   "ar": "اليوم اللي مشي فيه كانت بتمطر",
+   "bytes": 23232
+  },
+  {
+   "line": 5,
+   "file": "day04-line005.mp3",
+   "sentence_id": "fr-b1-day04-s05",
+   "fr": "Le restaurant où nous dînons est excellent.",
+   "ar": "المطعم اللي هنتعشى فيه ممتاز",
+   "bytes": 23808
+  },
+  {
+   "line": 6,
+   "file": "day04-line006.mp3",
+   "sentence_id": "fr-b1-day04-s06",
+   "fr": "C'est un film dont tout le monde parle.",
+   "ar": "ده فيلم الكل بيتكلم عنه",
+   "bytes": 17664
+  },
+  {
+   "line": 7,
+   "file": "day04-line007.mp3",
+   "sentence_id": "fr-b1-day04-s07",
+   "fr": "La femme dont le fils est médecin habite ici.",
+   "ar": "الست اللي ابنها دكتور ساكنة هنا",
+   "bytes": 27648
+  },
+  {
+   "line": 8,
+   "file": "day04-line008.mp3",
+   "sentence_id": "fr-b1-day04-s08",
+   "fr": "L'endroit où je travaille est calme.",
+   "ar": "المكان اللي بشتغل فيه هادي",
+   "bytes": 20352
+  },
+  {
+   "line": 9,
+   "file": "day04-line009.mp3",
+   "sentence_id": "fr-b1-day04-s09",
+   "fr": "Ce dont j'ai envie, c'est de repos.",
+   "ar": "اللي نفسي فيه هو الراحة",
+   "bytes": 19392
+  },
+  {
+   "line": 10,
+   "file": "day04-line010.mp3",
+   "sentence_id": "fr-b1-day04-s10",
+   "fr": "Le quartier dont tu rêves est très cher.",
+   "ar": "الحي اللي بتحلم بيه غالي جداً",
+   "bytes": 20352
+  }
+ ]
+}
