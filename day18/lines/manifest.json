@@ -1,0 +1,216 @@
+{
+ "level": "b1",
+ "day": 18,
+ "count": 26,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day18-line001.mp3",
+   "sentence_id": "fr-b1-day18-s01",
+   "fr": "Omar, tu as vu les infos ce matin ?",
+   "ar": "عمر، شفت الأخبار الصبح؟",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day18-line002.mp3",
+   "sentence_id": "fr-b1-day18-s02",
+   "fr": "Oui, il paraît que l'inondation a coupé la route.",
+   "ar": "أيوه، يظهر إن الفيضان قطع الطريق",
+   "bytes": 25728
+  },
+  {
+   "line": 3,
+   "file": "day18-line003.mp3",
+   "sentence_id": "fr-b1-day18-s03",
+   "fr": "À cause de la pluie, des centaines de personnes ont été évacuées.",
+   "ar": "بسبب المطر مئات الناس اتخلوا",
+   "bytes": 32064
+  },
+  {
+   "line": 4,
+   "file": "day18-line004.mp3",
+   "sentence_id": "fr-b1-day18-s04",
+   "fr": "C'est grave. Le réchauffement climatique n'aide pas.",
+   "ar": "ده خطير. الاحتباس الحراري مش بيساعد",
+   "bytes": 28032
+  },
+  {
+   "line": 5,
+   "file": "day18-line005.mp3",
+   "sentence_id": "fr-b1-day18-s05",
+   "fr": "Il faut que nous fassions quelque chose.",
+   "ar": "لازم نعمل حاجة",
+   "bytes": 16704
+  },
+  {
+   "line": 6,
+   "file": "day18-line006.mp3",
+   "sentence_id": "fr-b1-day18-s06",
+   "fr": "Je trie déjà mes déchets et je prends le vélo.",
+   "ar": "أنا بفرز زبالتي وباخد العجلة",
+   "bytes": 22848
+  },
+  {
+   "line": 7,
+   "file": "day18-line007.mp3",
+   "sentence_id": "fr-b1-day18-s07",
+   "fr": "Moi aussi. En marchant, je réduis ma pollution.",
+   "ar": "وأنا كمان. بالمشي بقلل تلوثي",
+   "bytes": 27072
+  },
+  {
+   "line": 8,
+   "file": "day18-line008.mp3",
+   "sentence_id": "fr-b1-day18-s08",
+   "fr": "Certes, mais les grandes entreprises devraient agir.",
+   "ar": "صحيح، بس الشركات الكبيرة المفروض تتصرف",
+   "bytes": 27072
+  },
+  {
+   "line": 9,
+   "file": "day18-line009.mp3",
+   "sentence_id": "fr-b1-day18-s09",
+   "fr": "Je suis d'accord. Ce sont elles qui polluent le plus.",
+   "ar": "موافقة. هما اللي بيلوثوا أكتر",
+   "bytes": 27072
+  },
+  {
+   "line": 10,
+   "file": "day18-line010.mp3",
+   "sentence_id": "fr-b1-day18-s10",
+   "fr": "On a lu un article sur les énergies renouvelables hier.",
+   "ar": "قرينا مقال عن الطاقة المتجددة امبارح",
+   "bytes": 28224
+  },
+  {
+   "line": 11,
+   "file": "day18-line011.mp3",
+   "sentence_id": "fr-b1-day18-s11",
+   "fr": "Oui, l'énergie solaire sera moins chère dans dix ans.",
+   "ar": "أيوه، الطاقة الشمسية هتبقى أرخص بعد عشر سنين",
+   "bytes": 26112
+  },
+  {
+   "line": 12,
+   "file": "day18-line012.mp3",
+   "sentence_id": "fr-b1-day18-s12",
+   "fr": "Si tout le monde faisait un geste, ça changerait beaucoup.",
+   "ar": "لو الكل عمل حاجة كان هيتغير كتير",
+   "bytes": 29568
+  },
+  {
+   "line": 13,
+   "file": "day18-line013.mp3",
+   "sentence_id": "fr-b1-day18-s13",
+   "fr": "Tu pourrais planter des arbres avec nous samedi.",
+   "ar": "ممكن تزرع شجر معانا السبت",
+   "bytes": 19968
+  },
+  {
+   "line": 14,
+   "file": "day18-line014.mp3",
+   "sentence_id": "fr-b1-day18-s14",
+   "fr": "Avec plaisir. Où est-ce que ça se passe ?",
+   "ar": "بكل سرور. فين ده؟",
+   "bytes": 20544
+  },
+  {
+   "line": 15,
+   "file": "day18-line015.mp3",
+   "sentence_id": "fr-b1-day18-s15",
+   "fr": "Dans le parc où nous avons pique-niqué.",
+   "ar": "في الحديقة اللي عملنا فيها نزهة",
+   "bytes": 18624
+  },
+  {
+   "line": 16,
+   "file": "day18-line016.mp3",
+   "sentence_id": "fr-b1-day18-s16",
+   "fr": "Je me souviens. À quelle heure ?",
+   "ar": "فاكر. الساعة كام؟",
+   "bytes": 16704
+  },
+  {
+   "line": 17,
+   "file": "day18-line017.mp3",
+   "sentence_id": "fr-b1-day18-s17",
+   "fr": "À neuf heures. Il faut apporter des gants.",
+   "ar": "الساعة تسعة. لازم تجيب جوانتي",
+   "bytes": 23808
+  },
+  {
+   "line": 18,
+   "file": "day18-line018.mp3",
+   "sentence_id": "fr-b1-day18-s18",
+   "fr": "D'accord. J'inviterai aussi mon frère.",
+   "ar": "ماشي. هعزم أخويا كمان",
+   "bytes": 19584
+  },
+  {
+   "line": 19,
+   "file": "day18-line019.mp3",
+   "sentence_id": "fr-b1-day18-s19",
+   "fr": "Excellente idée. Plus on est nombreux, mieux c'est.",
+   "ar": "فكرة ممتازة. كل ما نكون أكتر أحسن",
+   "bytes": 25728
+  },
+  {
+   "line": 20,
+   "file": "day18-line020.mp3",
+   "sentence_id": "fr-b1-day18-s20",
+   "fr": "Et après, on pourrait déjeuner ensemble.",
+   "ar": "وبعدين ممكن نتغدى مع بعض",
+   "bytes": 18048
+  },
+  {
+   "line": 21,
+   "file": "day18-line021.mp3",
+   "sentence_id": "fr-b1-day18-s21",
+   "fr": "Oui, c'est moi qui paie, cette fois.",
+   "ar": "أيوه، أنا اللي هدفع المرة دي",
+   "bytes": 17088
+  },
+  {
+   "line": 22,
+   "file": "day18-line022.mp3",
+   "sentence_id": "fr-b1-day18-s22",
+   "fr": "Non, on partage. Ce n'est pas si cher.",
+   "ar": "لأ، نتقاسم. مش غالي أوي",
+   "bytes": 26688
+  },
+  {
+   "line": 23,
+   "file": "day18-line023.mp3",
+   "sentence_id": "fr-b1-day18-s23",
+   "fr": "Comme tu voudras. Tu as les coordonnées du groupe ?",
+   "ar": "زي ما تحب. معاك بيانات المجموعة؟",
+   "bytes": 26304
+  },
+  {
+   "line": 24,
+   "file": "day18-line024.mp3",
+   "sentence_id": "fr-b1-day18-s24",
+   "fr": "Oui, je te les enverrai par message.",
+   "ar": "أيوه، هبعتهالك برسالة",
+   "bytes": 18432
+  },
+  {
+   "line": 25,
+   "file": "day18-line025.mp3",
+   "sentence_id": "fr-b1-day18-s25",
+   "fr": "Merci. À samedi alors !",
+   "ar": "شكراً. نشوفك السبت إذن!",
+   "bytes": 18432
+  },
+  {
+   "line": 26,
+   "file": "day18-line026.mp3",
+   "sentence_id": "fr-b1-day18-s26",
+   "fr": "À samedi !",
+   "ar": "نشوفك السبت!",
+   "bytes": 9408
+  }
+ ]
+}

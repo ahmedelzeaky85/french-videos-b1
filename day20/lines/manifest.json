@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 20,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day20-line001.mp3",
+   "sentence_id": "fr-b1-day20-s01",
+   "fr": "Je fais du sport trois fois par semaine.",
+   "ar": "بعمل رياضة تلات مرات في الأسبوع",
+   "bytes": 18048
+  },
+  {
+   "line": 2,
+   "file": "day20-line002.mp3",
+   "sentence_id": "fr-b1-day20-s02",
+   "fr": "Il faut manger équilibré pour rester en forme.",
+   "ar": "لازم تاكل صحي عشان تفضل في لياقتك",
+   "bytes": 24768
+  },
+  {
+   "line": 3,
+   "file": "day20-line003.mp3",
+   "sentence_id": "fr-b1-day20-s03",
+   "fr": "Je dors mal depuis quelques jours.",
+   "ar": "مش بنام كويس من كام يوم",
+   "bytes": 17088
+  },
+  {
+   "line": 4,
+   "file": "day20-line004.mp3",
+   "sentence_id": "fr-b1-day20-s04",
+   "fr": "Elle a arrêté de fumer il y a un an.",
+   "ar": "بطلت تدخن من سنة",
+   "bytes": 19392
+  },
+  {
+   "line": 5,
+   "file": "day20-line005.mp3",
+   "sentence_id": "fr-b1-day20-s05",
+   "fr": "Le stress peut rendre malade.",
+   "ar": "التوتر ممكن يمرّض",
+   "bytes": 19392
+  },
+  {
+   "line": 6,
+   "file": "day20-line006.mp3",
+   "sentence_id": "fr-b1-day20-s06",
+   "fr": "Je me sens beaucoup mieux aujourd'hui.",
+   "ar": "حاسس بتحسن كبير النهارده",
+   "bytes": 19968
+  },
+  {
+   "line": 7,
+   "file": "day20-line007.mp3",
+   "sentence_id": "fr-b1-day20-s07",
+   "fr": "Évitez le sucre et le sel.",
+   "ar": "تجنب السكر والملح",
+   "bytes": 21312
+  },
+  {
+   "line": 8,
+   "file": "day20-line008.mp3",
+   "sentence_id": "fr-b1-day20-s08",
+   "fr": "Ma sœur suit un régime depuis un mois.",
+   "ar": "أختي بتعمل ريجيم من شهر",
+   "bytes": 21312
+  },
+  {
+   "line": 9,
+   "file": "day20-line009.mp3",
+   "sentence_id": "fr-b1-day20-s09",
+   "fr": "Marcher trente minutes par jour fait du bien.",
+   "ar": "المشي تلاتين دقيقة في اليوم مفيد",
+   "bytes": 19968
+  },
+  {
+   "line": 10,
+   "file": "day20-line010.mp3",
+   "sentence_id": "fr-b1-day20-s10",
+   "fr": "Il est essentiel de bien se reposer.",
+   "ar": "من الضروري ترتاح كويس",
+   "bytes": 23424
+  }
+ ]
+}

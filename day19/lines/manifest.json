@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 19,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day19-line001.mp3",
+   "sentence_id": "fr-b1-day19-s01",
+   "fr": "J'ai perdu ma valise à l'aéroport.",
+   "ar": "ضيعت شنطتي في المطار",
+   "bytes": 21312
+  },
+  {
+   "line": 2,
+   "file": "day19-line002.mp3",
+   "sentence_id": "fr-b1-day19-s02",
+   "fr": "Notre vol a été retardé de trois heures.",
+   "ar": "رحلتنا اتأخرت تلات ساعات",
+   "bytes": 21504
+  },
+  {
+   "line": 3,
+   "file": "day19-line003.mp3",
+   "sentence_id": "fr-b1-day19-s03",
+   "fr": "Je voudrais déclarer un vol.",
+   "ar": "عايز أبلغ عن سرقة",
+   "bytes": 19968
+  },
+  {
+   "line": 4,
+   "file": "day19-line004.mp3",
+   "sentence_id": "fr-b1-day19-s04",
+   "fr": "La voiture est tombée en panne sur l'autoroute.",
+   "ar": "العربية عطلت على الطريق السريع",
+   "bytes": 25152
+  },
+  {
+   "line": 5,
+   "file": "day19-line005.mp3",
+   "sentence_id": "fr-b1-day19-s05",
+   "fr": "Pouvez-vous appeler un taxi pour moi ?",
+   "ar": "ممكن تنادي لي تاكسي؟",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day19-line006.mp3",
+   "sentence_id": "fr-b1-day19-s06",
+   "fr": "Nous avons raté la correspondance.",
+   "ar": "فاتنا الترانزيت",
+   "bytes": 18048
+  },
+  {
+   "line": 7,
+   "file": "day19-line007.mp3",
+   "sentence_id": "fr-b1-day19-s07",
+   "fr": "Où se trouve le bureau des objets perdus ?",
+   "ar": "فين مكتب المفقودات؟",
+   "bytes": 23232
+  },
+  {
+   "line": 8,
+   "file": "day19-line008.mp3",
+   "sentence_id": "fr-b1-day19-s08",
+   "fr": "Mon passeport expire dans deux mois.",
+   "ar": "جواز سفري هينتهي كمان شهرين",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day19-line009.mp3",
+   "sentence_id": "fr-b1-day19-s09",
+   "fr": "Je voudrais changer de l'argent.",
+   "ar": "عايز أصرف فلوس",
+   "bytes": 15552
+  },
+  {
+   "line": 10,
+   "file": "day19-line010.mp3",
+   "sentence_id": "fr-b1-day19-s10",
+   "fr": "Pourriez-vous m'indiquer le chemin ?",
+   "ar": "ممكن تدلني على الطريق؟",
+   "bytes": 17664
+  }
+ ]
+}
