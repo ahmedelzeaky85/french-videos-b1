@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 9,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day09-line001.mp3",
+   "sentence_id": "fr-b1-day09-s01",
+   "fr": "Ce livre a été écrit par un jeune auteur.",
+   "ar": "الكتاب ده كتبه مؤلف شاب",
+   "bytes": 21504
+  },
+  {
+   "line": 2,
+   "file": "day09-line002.mp3",
+   "sentence_id": "fr-b1-day09-s02",
+   "fr": "La porte est fermée à dix heures.",
+   "ar": "الباب بيتقفل الساعة عشرة",
+   "bytes": 20352
+  },
+  {
+   "line": 3,
+   "file": "day09-line003.mp3",
+   "sentence_id": "fr-b1-day09-s03",
+   "fr": "Mon vélo a été volé hier.",
+   "ar": "عجلتي اتسرقت امبارح",
+   "bytes": 19392
+  },
+  {
+   "line": 4,
+   "file": "day09-line004.mp3",
+   "sentence_id": "fr-b1-day09-s04",
+   "fr": "Les résultats seront publiés lundi.",
+   "ar": "النتايج هتتنشر يوم الاتنين",
+   "bytes": 20544
+  },
+  {
+   "line": 5,
+   "file": "day09-line005.mp3",
+   "sentence_id": "fr-b1-day09-s05",
+   "fr": "Elle a été invitée à la conférence.",
+   "ar": "اتعزمت على المؤتمر",
+   "bytes": 19008
+  },
+  {
+   "line": 6,
+   "file": "day09-line006.mp3",
+   "sentence_id": "fr-b1-day09-s06",
+   "fr": "Le pont est construit depuis longtemps.",
+   "ar": "الكوبري متبني من زمان",
+   "bytes": 18432
+  },
+  {
+   "line": 7,
+   "file": "day09-line007.mp3",
+   "sentence_id": "fr-b1-day09-s07",
+   "fr": "Nous avons été surpris par la nouvelle.",
+   "ar": "اتفاجئنا بالخبر",
+   "bytes": 23424
+  },
+  {
+   "line": 8,
+   "file": "day09-line008.mp3",
+   "sentence_id": "fr-b1-day09-s08",
+   "fr": "Cette règle est respectée par tout le monde.",
+   "ar": "القاعدة دي الكل بيحترمها",
+   "bytes": 26304
+  },
+  {
+   "line": 9,
+   "file": "day09-line009.mp3",
+   "sentence_id": "fr-b1-day09-s09",
+   "fr": "Le match a été annulé à cause de la pluie.",
+   "ar": "الماتش اتلغى بسبب المطر",
+   "bytes": 22848
+  },
+  {
+   "line": 10,
+   "file": "day09-line010.mp3",
+   "sentence_id": "fr-b1-day09-s10",
+   "fr": "Les billets sont vendus en ligne.",
+   "ar": "التذاكر بتتباع أونلاين",
+   "bytes": 16704
+  }
+ ]
+}
