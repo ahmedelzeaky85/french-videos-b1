@@ -1,0 +1,216 @@
+{
+ "level": "b1",
+ "day": 12,
+ "count": 26,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day12-line001.mp3",
+   "sentence_id": "fr-b1-day12-s01",
+   "fr": "Bonjour, j'ai rendez-vous pour un entretien à dix heures.",
+   "ar": "صباح الخير، عندي مقابلة الساعة عشرة",
+   "bytes": 27648
+  },
+  {
+   "line": 2,
+   "file": "day12-line002.mp3",
+   "sentence_id": "fr-b1-day12-s02",
+   "fr": "Bonjour madame. Asseyez-vous, je vous en prie.",
+   "ar": "صباح الخير يا فندم. اتفضلي اقعدي",
+   "bytes": 22848
+  },
+  {
+   "line": 3,
+   "file": "day12-line003.mp3",
+   "sentence_id": "fr-b1-day12-s03",
+   "fr": "Je vous remercie d'être venue. Parlez-moi de votre parcours.",
+   "ar": "شكراً إنك جيتي. احكيلي عن مسيرتك",
+   "bytes": 27648
+  },
+  {
+   "line": 4,
+   "file": "day12-line004.mp3",
+   "sentence_id": "fr-b1-day12-s04",
+   "fr": "J'ai étudié la gestion, puis j'ai travaillé cinq ans dans une banque.",
+   "ar": "درست إدارة، وبعدين اشتغلت خمس سنين في بنك",
+   "bytes": 34368
+  },
+  {
+   "line": 5,
+   "file": "day12-line005.mp3",
+   "sentence_id": "fr-b1-day12-s05",
+   "fr": "Pourquoi avez-vous quitté votre poste ?",
+   "ar": "ليه سيبتي وظيفتك؟",
+   "bytes": 17088
+  },
+  {
+   "line": 6,
+   "file": "day12-line006.mp3",
+   "sentence_id": "fr-b1-day12-s06",
+   "fr": "Parce que je voulais plus de responsabilités.",
+   "ar": "لأني عايزة مسؤوليات أكتر",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day12-line007.mp3",
+   "sentence_id": "fr-b1-day12-s07",
+   "fr": "Quel est votre point fort ?",
+   "ar": "إيه نقطة قوتك؟",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day12-line008.mp3",
+   "sentence_id": "fr-b1-day12-s08",
+   "fr": "Je sais travailler en équipe et gérer le stress.",
+   "ar": "بعرف أشتغل في فريق وأتعامل مع الضغط",
+   "bytes": 24768
+  },
+  {
+   "line": 9,
+   "file": "day12-line009.mp3",
+   "sentence_id": "fr-b1-day12-s09",
+   "fr": "Avez-vous déjà dirigé une équipe ?",
+   "ar": "قبل كده قدتي فريق؟",
+   "bytes": 17472
+  },
+  {
+   "line": 10,
+   "file": "day12-line010.mp3",
+   "sentence_id": "fr-b1-day12-s10",
+   "fr": "Oui, j'ai géré dix personnes pendant deux ans.",
+   "ar": "أيوه، أدرت عشرة أشخاص لمدة سنتين",
+   "bytes": 22464
+  },
+  {
+   "line": 11,
+   "file": "day12-line011.mp3",
+   "sentence_id": "fr-b1-day12-s11",
+   "fr": "Qu'est-ce qui vous motive dans ce poste ?",
+   "ar": "إيه اللي بيحمسك في الوظيفة دي؟",
+   "bytes": 19968
+  },
+  {
+   "line": 12,
+   "file": "day12-line012.mp3",
+   "sentence_id": "fr-b1-day12-s12",
+   "fr": "C'est une entreprise dont j'admire les projets.",
+   "ar": "شركة بعجب بمشاريعها",
+   "bytes": 21312
+  },
+  {
+   "line": 13,
+   "file": "day12-line013.mp3",
+   "sentence_id": "fr-b1-day12-s13",
+   "fr": "Vous parlez quelles langues ?",
+   "ar": "بتتكلمي إيه لغات؟",
+   "bytes": 12864
+  },
+  {
+   "line": 14,
+   "file": "day12-line014.mp3",
+   "sentence_id": "fr-b1-day12-s14",
+   "fr": "Je maîtrise l'arabe, l'anglais et le français.",
+   "ar": "بتقن العربي والإنجليزي والفرنسي",
+   "bytes": 27648
+  },
+  {
+   "line": 15,
+   "file": "day12-line015.mp3",
+   "sentence_id": "fr-b1-day12-s15",
+   "fr": "Quand seriez-vous disponible ?",
+   "ar": "إمتى تكوني متاحة؟",
+   "bytes": 14592
+  },
+  {
+   "line": 16,
+   "file": "day12-line016.mp3",
+   "sentence_id": "fr-b1-day12-s16",
+   "fr": "À partir du mois prochain, si possible.",
+   "ar": "من الشهر الجاي لو ممكن",
+   "bytes": 19392
+  },
+  {
+   "line": 17,
+   "file": "day12-line017.mp3",
+   "sentence_id": "fr-b1-day12-s17",
+   "fr": "Quelles sont vos prétentions salariales ?",
+   "ar": "إيه توقعاتك للمرتب؟",
+   "bytes": 20544
+  },
+  {
+   "line": 18,
+   "file": "day12-line018.mp3",
+   "sentence_id": "fr-b1-day12-s18",
+   "fr": "Je préférerais en discuter après avoir vu les missions.",
+   "ar": "أفضل نتناقش بعد ما أشوف المهام",
+   "bytes": 25344
+  },
+  {
+   "line": 19,
+   "file": "day12-line019.mp3",
+   "sentence_id": "fr-b1-day12-s19",
+   "fr": "Très bien. Avez-vous des questions ?",
+   "ar": "تمام. عندك أسئلة؟",
+   "bytes": 18624
+  },
+  {
+   "line": 20,
+   "file": "day12-line020.mp3",
+   "sentence_id": "fr-b1-day12-s20",
+   "fr": "Oui, est-ce qu'il y a des possibilités de formation ?",
+   "ar": "أيوه، في فرص تدريب؟",
+   "bytes": 27072
+  },
+  {
+   "line": 21,
+   "file": "day12-line021.mp3",
+   "sentence_id": "fr-b1-day12-s21",
+   "fr": "Oui, notre entreprise propose des cours chaque année.",
+   "ar": "أيوه، شركتنا بتقدم دورات كل سنة",
+   "bytes": 24768
+  },
+  {
+   "line": 22,
+   "file": "day12-line022.mp3",
+   "sentence_id": "fr-b1-day12-s22",
+   "fr": "C'est une très bonne nouvelle.",
+   "ar": "ده خبر كويس جداً",
+   "bytes": 15552
+  },
+  {
+   "line": 23,
+   "file": "day12-line023.mp3",
+   "sentence_id": "fr-b1-day12-s23",
+   "fr": "Nous vous répondrons dans une semaine.",
+   "ar": "هنرد عليكي خلال أسبوع",
+   "bytes": 17664
+  },
+  {
+   "line": 24,
+   "file": "day12-line024.mp3",
+   "sentence_id": "fr-b1-day12-s24",
+   "fr": "Je vous enverrai mon CV par mail ce soir.",
+   "ar": "هبعتلكم سيرتي بالإيميل الليلة",
+   "bytes": 22464
+  },
+  {
+   "line": 25,
+   "file": "day12-line025.mp3",
+   "sentence_id": "fr-b1-day12-s25",
+   "fr": "Parfait. Merci d'être venue.",
+   "ar": "تمام. شكراً إنك جيتي",
+   "bytes": 17664
+  },
+  {
+   "line": 26,
+   "file": "day12-line026.mp3",
+   "sentence_id": "fr-b1-day12-s26",
+   "fr": "Merci à vous. Au revoir !",
+   "ar": "شكراً ليكم. مع السلامة!",
+   "bytes": 17472
+  }
+ ]
+}

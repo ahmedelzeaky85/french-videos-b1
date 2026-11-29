@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 13,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day13-line001.mp3",
+   "sentence_id": "fr-b1-day13-s01",
+   "fr": "Quand tu arriveras, j'aurai fini.",
+   "ar": "لما توصل أكون خلصت",
+   "bytes": 17088
+  },
+  {
+   "line": 2,
+   "file": "day13-line002.mp3",
+   "sentence_id": "fr-b1-day13-s02",
+   "fr": "Demain à midi, il aura terminé son rapport.",
+   "ar": "بكره الضهر هيكون خلص التقرير",
+   "bytes": 25152
+  },
+  {
+   "line": 3,
+   "file": "day13-line003.mp3",
+   "sentence_id": "fr-b1-day13-s03",
+   "fr": "Dès que nous aurons mangé, nous partirons.",
+   "ar": "أول ما ناكل هنمشي",
+   "bytes": 20928
+  },
+  {
+   "line": 4,
+   "file": "day13-line004.mp3",
+   "sentence_id": "fr-b1-day13-s04",
+   "fr": "Elle sera partie avant ton arrivée.",
+   "ar": "هتكون مشيت قبل ما توصل",
+   "bytes": 20352
+  },
+  {
+   "line": 5,
+   "file": "day13-line005.mp3",
+   "sentence_id": "fr-b1-day13-s05",
+   "fr": "Dans un an, j'aurai appris le français.",
+   "ar": "بعد سنة هكون اتعلمت فرنساوي",
+   "bytes": 20928
+  },
+  {
+   "line": 6,
+   "file": "day13-line006.mp3",
+   "sentence_id": "fr-b1-day13-s06",
+   "fr": "Quand il aura compris, il sera content.",
+   "ar": "لما يفهم هيبقى مبسوط",
+   "bytes": 19584
+  },
+  {
+   "line": 7,
+   "file": "day13-line007.mp3",
+   "sentence_id": "fr-b1-day13-s07",
+   "fr": "Nous aurons fini avant la nuit.",
+   "ar": "هنكون خلصنا قبل الليل",
+   "bytes": 18624
+  },
+  {
+   "line": 8,
+   "file": "day13-line008.mp3",
+   "sentence_id": "fr-b1-day13-s08",
+   "fr": "Tu auras reçu mon message d'ici ce soir.",
+   "ar": "هتكون استلمت رسالتي قبل الليلة",
+   "bytes": 18432
+  },
+  {
+   "line": 9,
+   "file": "day13-line009.mp3",
+   "sentence_id": "fr-b1-day13-s09",
+   "fr": "Une fois qu'ils seront rentrés, on dînera.",
+   "ar": "بعد ما يرجعوا هنتعشى",
+   "bytes": 19584
+  },
+  {
+   "line": 10,
+   "file": "day13-line010.mp3",
+   "sentence_id": "fr-b1-day13-s10",
+   "fr": "Je t'appellerai après que j'aurai vu le médecin.",
+   "ar": "هكلمك بعد ما أشوف الدكتور",
+   "bytes": 19392
+  }
+ ]
+}
