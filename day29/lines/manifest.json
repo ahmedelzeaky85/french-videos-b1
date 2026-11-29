@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 29,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day29-line001.mp3",
+   "sentence_id": "fr-b1-day29-s01",
+   "fr": "Il faut que tu fasses attention.",
+   "ar": "لازم تاخد بالك",
+   "bytes": 14592
+  },
+  {
+   "line": 2,
+   "file": "day29-line002.mp3",
+   "sentence_id": "fr-b1-day29-s02",
+   "fr": "Le film que nous avons vu m'a beaucoup plu.",
+   "ar": "الفيلم اللي شفناه عجبني أوي",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day29-line003.mp3",
+   "sentence_id": "fr-b1-day29-s03",
+   "fr": "Quand je suis arrivé, il avait déjà mangé.",
+   "ar": "لما وصلت كان أكل خلاص",
+   "bytes": 23232
+  },
+  {
+   "line": 4,
+   "file": "day29-line004.mp3",
+   "sentence_id": "fr-b1-day29-s04",
+   "fr": "Si j'avais le temps, je voyagerais plus.",
+   "ar": "لو معايا وقت كنت سافرت أكتر",
+   "bytes": 23232
+  },
+  {
+   "line": 5,
+   "file": "day29-line005.mp3",
+   "sentence_id": "fr-b1-day29-s05",
+   "fr": "Elle m'a dit qu'elle viendrait demain.",
+   "ar": "قالتلي إنها هتيجي بكره",
+   "bytes": 15168
+  },
+  {
+   "line": 6,
+   "file": "day29-line006.mp3",
+   "sentence_id": "fr-b1-day29-s06",
+   "fr": "Ce livre a été écrit il y a dix ans.",
+   "ar": "الكتاب ده اتكتب من عشر سنين",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day29-line007.mp3",
+   "sentence_id": "fr-b1-day29-s07",
+   "fr": "Bien qu'il soit tard, je continue à travailler.",
+   "ar": "رغم إن الوقت متأخر، بكمل شغل",
+   "bytes": 25728
+  },
+  {
+   "line": 8,
+   "file": "day29-line008.mp3",
+   "sentence_id": "fr-b1-day29-s08",
+   "fr": "Je l'ai appris en lisant des articles.",
+   "ar": "اتعلمته وأنا بقرا مقالات",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day29-line009.mp3",
+   "sentence_id": "fr-b1-day29-s09",
+   "fr": "Dès qu'il aura fini, il t'appellera.",
+   "ar": "أول ما يخلص هيكلمك",
+   "bytes": 17664
+  },
+  {
+   "line": 10,
+   "file": "day29-line010.mp3",
+   "sentence_id": "fr-b1-day29-s10",
+   "fr": "Tu me le donnes, s'il te plaît ?",
+   "ar": "تديهولي لو سمحت؟",
+   "bytes": 14592
+  }
+ ]
+}

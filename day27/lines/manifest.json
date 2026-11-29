@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 27,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day27-line001.mp3",
+   "sentence_id": "fr-b1-day27-s01",
+   "fr": "Je suis très fier de toi.",
+   "ar": "فخور بيك جداً",
+   "bytes": 16128
+  },
+  {
+   "line": 2,
+   "file": "day27-line002.mp3",
+   "sentence_id": "fr-b1-day27-s02",
+   "fr": "Elle était déçue par sa réponse.",
+   "ar": "كانت متضايقة من رده",
+   "bytes": 20544
+  },
+  {
+   "line": 3,
+   "file": "day27-line003.mp3",
+   "sentence_id": "fr-b1-day27-s03",
+   "fr": "Nous nous entendons très bien.",
+   "ar": "بنتفاهم كويس جداً",
+   "bytes": 16512
+  },
+  {
+   "line": 4,
+   "file": "day27-line004.mp3",
+   "sentence_id": "fr-b1-day27-s04",
+   "fr": "Il m'a manqué pendant son voyage.",
+   "ar": "وحشني وهو مسافر",
+   "bytes": 18432
+  },
+  {
+   "line": 5,
+   "file": "day27-line005.mp3",
+   "sentence_id": "fr-b1-day27-s05",
+   "fr": "Ne t'énerve pas pour si peu.",
+   "ar": "ماتتعصبش على حاجة بسيطة",
+   "bytes": 17088
+  },
+  {
+   "line": 6,
+   "file": "day27-line006.mp3",
+   "sentence_id": "fr-b1-day27-s06",
+   "fr": "Je me sens seul depuis son départ.",
+   "ar": "حاسس بالوحدة من ساعة ما سافر",
+   "bytes": 22464
+  },
+  {
+   "line": 7,
+   "file": "day27-line007.mp3",
+   "sentence_id": "fr-b1-day27-s07",
+   "fr": "Ils se sont disputés hier soir.",
+   "ar": "اتخانقوا امبارح بالليل",
+   "bytes": 17088
+  },
+  {
+   "line": 8,
+   "file": "day27-line008.mp3",
+   "sentence_id": "fr-b1-day27-s08",
+   "fr": "Elle m'a pardonné après une longue discussion.",
+   "ar": "سامحتني بعد كلام طويل",
+   "bytes": 23808
+  },
+  {
+   "line": 9,
+   "file": "day27-line009.mp3",
+   "sentence_id": "fr-b1-day27-s09",
+   "fr": "Fais-moi confiance, je ne dirai rien.",
+   "ar": "ثق فيا، مش هقول حاجة",
+   "bytes": 20928
+  },
+  {
+   "line": 10,
+   "file": "day27-line010.mp3",
+   "sentence_id": "fr-b1-day27-s10",
+   "fr": "Je suis tombé amoureux de cette ville.",
+   "ar": "وقعت في حب المدينة دي",
+   "bytes": 20928
+  }
+ ]
+}

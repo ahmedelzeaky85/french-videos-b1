@@ -1,0 +1,208 @@
+{
+ "level": "b1",
+ "day": 30,
+ "count": 25,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day30-line001.mp3",
+   "sentence_id": "fr-b1-day30-s01",
+   "fr": "Omar, c'est la fin du niveau trois. Tu es content de toi ?",
+   "ar": "عمر، ده آخر المستوى التالت. راضي عن نفسك؟",
+   "bytes": 31488
+  },
+  {
+   "line": 2,
+   "file": "day30-line002.mp3",
+   "sentence_id": "fr-b1-day30-s02",
+   "fr": "Oui, même si certains jours étaient difficiles.",
+   "ar": "أيوه، حتى لو كانت أيام صعبة",
+   "bytes": 24384
+  },
+  {
+   "line": 3,
+   "file": "day30-line003.mp3",
+   "sentence_id": "fr-b1-day30-s03",
+   "fr": "Moi, j'ai l'impression d'avoir beaucoup progressé.",
+   "ar": "أنا حاسة إني اتحسنت كتير",
+   "bytes": 21312
+  },
+  {
+   "line": 4,
+   "file": "day30-line004.mp3",
+   "sentence_id": "fr-b1-day30-s04",
+   "fr": "Tu parles bien mieux qu'au début.",
+   "ar": "بتتكلمي أحسن بكتير من الأول",
+   "bytes": 15552
+  },
+  {
+   "line": 5,
+   "file": "day30-line005.mp3",
+   "sentence_id": "fr-b1-day30-s05",
+   "fr": "Grâce à tes conseils, j'ai compris le subjonctif.",
+   "ar": "بفضل نصايحك فهمت الـ subjonctif",
+   "bytes": 26688
+  },
+  {
+   "line": 6,
+   "file": "day30-line006.mp3",
+   "sentence_id": "fr-b1-day30-s06",
+   "fr": "Il faut que tu continues à pratiquer tous les jours.",
+   "ar": "لازم تكملي تتمرني كل يوم",
+   "bytes": 21888
+  },
+  {
+   "line": 7,
+   "file": "day30-line007.mp3",
+   "sentence_id": "fr-b1-day30-s07",
+   "fr": "Je regarde des films en français en lisant les sous-titres.",
+   "ar": "بتفرج على أفلام فرنساوي وأنا بقرا الترجمة",
+   "bytes": 28608
+  },
+  {
+   "line": 8,
+   "file": "day30-line008.mp3",
+   "sentence_id": "fr-b1-day30-s08",
+   "fr": "C'est une bonne méthode. Moi, j'écoute des podcasts.",
+   "ar": "طريقة كويسة. أنا بسمع بودكاست",
+   "bytes": 26112
+  },
+  {
+   "line": 9,
+   "file": "day30-line009.mp3",
+   "sentence_id": "fr-b1-day30-s09",
+   "fr": "Si on avait commencé plus tôt, on parlerait déjà couramment.",
+   "ar": "لو كنا بدأنا بدري كنا بنتكلم بطلاقة",
+   "bytes": 27648
+  },
+  {
+   "line": 10,
+   "file": "day30-line010.mp3",
+   "sentence_id": "fr-b1-day30-s10",
+   "fr": "Peut-être, mais nous avons fait du chemin.",
+   "ar": "يمكن، بس قطعنا مشوار",
+   "bytes": 19392
+  },
+  {
+   "line": 11,
+   "file": "day30-line011.mp3",
+   "sentence_id": "fr-b1-day30-s11",
+   "fr": "Quand nous aurons fini le niveau suivant, nous pourrons voyager.",
+   "ar": "لما نخلص المستوى الجاي هنقدر نسافر",
+   "bytes": 29568
+  },
+  {
+   "line": 12,
+   "file": "day30-line012.mp3",
+   "sentence_id": "fr-b1-day30-s12",
+   "fr": "Je voudrais passer l'examen officiel, un jour.",
+   "ar": "عايز أدخل الامتحان الرسمي يوم",
+   "bytes": 22848
+  },
+  {
+   "line": 13,
+   "file": "day30-line013.mp3",
+   "sentence_id": "fr-b1-day30-s13",
+   "fr": "Ce serait génial. Tu sais quand il a lieu ?",
+   "ar": "ده يبقى رائع. عارف بيبقى إمتى؟",
+   "bytes": 23232
+  },
+  {
+   "line": 14,
+   "file": "day30-line014.mp3",
+   "sentence_id": "fr-b1-day30-s14",
+   "fr": "Il paraît qu'il y a une session en juin.",
+   "ar": "يظهر في دورة في يونيو",
+   "bytes": 16512
+  },
+  {
+   "line": 15,
+   "file": "day30-line015.mp3",
+   "sentence_id": "fr-b1-day30-s15",
+   "fr": "On pourrait s'inscrire ensemble.",
+   "ar": "ممكن نسجل مع بعض",
+   "bytes": 15744
+  },
+  {
+   "line": 16,
+   "file": "day30-line016.mp3",
+   "sentence_id": "fr-b1-day30-s16",
+   "fr": "Bonne idée. Je regarderai les démarches demain.",
+   "ar": "فكرة كويسة. هشوف الإجراءات بكره",
+   "bytes": 23232
+  },
+  {
+   "line": 17,
+   "file": "day30-line017.mp3",
+   "sentence_id": "fr-b1-day30-s17",
+   "fr": "N'oublie pas qu'il faut un justificatif.",
+   "ar": "ماتنساش إن لازم إثبات",
+   "bytes": 19584
+  },
+  {
+   "line": 18,
+   "file": "day30-line018.mp3",
+   "sentence_id": "fr-b1-day30-s18",
+   "fr": "Je sais, je préparerai tous les documents.",
+   "ar": "عارف، هجهز كل الورق",
+   "bytes": 22464
+  },
+  {
+   "line": 19,
+   "file": "day30-line019.mp3",
+   "sentence_id": "fr-b1-day30-s19",
+   "fr": "Le niveau quatre sera plus difficile, non ?",
+   "ar": "المستوى الرابع هيبقى أصعب، مش كده؟",
+   "bytes": 21888
+  },
+  {
+   "line": 20,
+   "file": "day30-line020.mp3",
+   "sentence_id": "fr-b1-day30-s20",
+   "fr": "Oui, mais nous avons de bonnes bases.",
+   "ar": "أيوه، بس عندنا أساس كويس",
+   "bytes": 21888
+  },
+  {
+   "line": 21,
+   "file": "day30-line021.mp3",
+   "sentence_id": "fr-b1-day30-s21",
+   "fr": "On révisera ensemble chaque semaine.",
+   "ar": "هنراجع مع بعض كل أسبوع",
+   "bytes": 18048
+  },
+  {
+   "line": 22,
+   "file": "day30-line022.mp3",
+   "sentence_id": "fr-b1-day30-s22",
+   "fr": "D'accord. Qu'est-ce que tu feras ce week-end ?",
+   "ar": "ماشي. هتعملي إيه الويك إند؟",
+   "bytes": 25344
+  },
+  {
+   "line": 23,
+   "file": "day30-line023.mp3",
+   "sentence_id": "fr-b1-day30-s23",
+   "fr": "Je me reposerai. J'en ai bien besoin.",
+   "ar": "هرتاح. محتاجة ده أوي",
+   "bytes": 22848
+  },
+  {
+   "line": 24,
+   "file": "day30-line024.mp3",
+   "sentence_id": "fr-b1-day30-s24",
+   "fr": "Tu l'as bien mérité, bravo !",
+   "ar": "تستاهلي، برافو!",
+   "bytes": 18432
+  },
+  {
+   "line": 25,
+   "file": "day30-line025.mp3",
+   "sentence_id": "fr-b1-day30-s25",
+   "fr": "Toi aussi. À bientôt pour la suite !",
+   "ar": "وإنت كمان. نشوفك قريب للباقي!",
+   "bytes": 21888
+  }
+ ]
+}

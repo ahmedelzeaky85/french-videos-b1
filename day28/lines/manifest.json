@@ -1,0 +1,88 @@
+{
+ "level": "b1",
+ "day": 28,
+ "count": 10,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day28-line001.mp3",
+   "sentence_id": "fr-b1-day28-s01",
+   "fr": "Je voudrais ouvrir un compte bancaire.",
+   "ar": "عايز أفتح حساب بنكي",
+   "bytes": 22272
+  },
+  {
+   "line": 2,
+   "file": "day28-line002.mp3",
+   "sentence_id": "fr-b1-day28-s02",
+   "fr": "Je dois retirer de l'argent au distributeur.",
+   "ar": "لازم أسحب فلوس من الماكينة",
+   "bytes": 20928
+  },
+  {
+   "line": 3,
+   "file": "day28-line003.mp3",
+   "sentence_id": "fr-b1-day28-s03",
+   "fr": "Ma carte a été bloquée.",
+   "ar": "الكارت بتاعي اتوقف",
+   "bytes": 15552
+  },
+  {
+   "line": 4,
+   "file": "day28-line004.mp3",
+   "sentence_id": "fr-b1-day28-s04",
+   "fr": "Il faut payer le loyer avant le cinq.",
+   "ar": "لازم ندفع الإيجار قبل الخمسة",
+   "bytes": 22464
+  },
+  {
+   "line": 5,
+   "file": "day28-line005.mp3",
+   "sentence_id": "fr-b1-day28-s05",
+   "fr": "Je fais des économies pour acheter une voiture.",
+   "ar": "بوفر عشان أشتري عربية",
+   "bytes": 21888
+  },
+  {
+   "line": 6,
+   "file": "day28-line006.mp3",
+   "sentence_id": "fr-b1-day28-s06",
+   "fr": "Ce prix est trop élevé pour mon budget.",
+   "ar": "السعر ده عالي على ميزانيتي",
+   "bytes": 20544
+  },
+  {
+   "line": 7,
+   "file": "day28-line007.mp3",
+   "sentence_id": "fr-b1-day28-s07",
+   "fr": "Pouvez-vous me faire un virement ?",
+   "ar": "ممكن تحولي مبلغ؟",
+   "bytes": 14784
+  },
+  {
+   "line": 8,
+   "file": "day28-line008.mp3",
+   "sentence_id": "fr-b1-day28-s08",
+   "fr": "Les frais bancaires sont chers.",
+   "ar": "مصاريف البنك غالية",
+   "bytes": 16512
+  },
+  {
+   "line": 9,
+   "file": "day28-line009.mp3",
+   "sentence_id": "fr-b1-day28-s09",
+   "fr": "J'ai dépensé tout mon salaire ce mois-ci.",
+   "ar": "صرفت مرتبي كله الشهر ده",
+   "bytes": 21888
+  },
+  {
+   "line": 10,
+   "file": "day28-line010.mp3",
+   "sentence_id": "fr-b1-day28-s10",
+   "fr": "Il a emprunté de l'argent à un ami.",
+   "ar": "استلف فلوس من صاحبه",
+   "bytes": 18624
+  }
+ ]
+}
