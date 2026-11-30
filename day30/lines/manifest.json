@@ -1,208 +1,1032 @@
 {
  "level": "b1",
  "day": 30,
- "count": 25,
+ "count": 128,
  "format": "mp3 mono 24kHz 64kbps",
  "lines": [
   {
    "line": 1,
    "file": "day30-line001.mp3",
-   "sentence_id": "fr-b1-day30-s01",
-   "fr": "Omar, c'est la fin du niveau trois. Tu es content de toi ?",
-   "ar": "عمر، ده آخر المستوى التالت. راضي عن نفسك؟",
-   "bytes": 31488
+   "sentence_id": "fr-b1-day30r-001",
+   "fr": "Bienvenue dans la grande révision du niveau.",
+   "ar": "أهلاً بيك في المراجعة الكبيرة للمستوى",
+   "bytes": 25344
   },
   {
    "line": 2,
    "file": "day30-line002.mp3",
-   "sentence_id": "fr-b1-day30-s02",
-   "fr": "Oui, même si certains jours étaient difficiles.",
-   "ar": "أيوه، حتى لو كانت أيام صعبة",
-   "bytes": 24384
+   "sentence_id": "fr-b1-day30r-002",
+   "fr": "Nous allons repasser ensemble les phrases clés de chaque jour.",
+   "ar": "هنراجع مع بعض أهم جمل كل يوم",
+   "bytes": 27648
   },
   {
    "line": 3,
    "file": "day30-line003.mp3",
-   "sentence_id": "fr-b1-day30-s03",
-   "fr": "Moi, j'ai l'impression d'avoir beaucoup progressé.",
-   "ar": "أنا حاسة إني اتحسنت كتير",
-   "bytes": 21312
+   "sentence_id": "fr-b1-day30r-003",
+   "fr": "Jour 1 : Le conditionnel de politesse.",
+   "ar": "اليوم 1 : أدب الطلب",
+   "bytes": 30528
   },
   {
    "line": 4,
    "file": "day30-line004.mp3",
-   "sentence_id": "fr-b1-day30-s04",
-   "fr": "Tu parles bien mieux qu'au début.",
-   "ar": "بتتكلمي أحسن بكتير من الأول",
-   "bytes": 15552
+   "sentence_id": "fr-b1-day30r-004",
+   "fr": "Pourriez-vous répéter la question ?",
+   "ar": "ممكن تعيد السؤال؟",
+   "bytes": 19392
   },
   {
    "line": 5,
    "file": "day30-line005.mp3",
-   "sentence_id": "fr-b1-day30-s05",
-   "fr": "Grâce à tes conseils, j'ai compris le subjonctif.",
-   "ar": "بفضل نصايحك فهمت الـ subjonctif",
-   "bytes": 26688
+   "sentence_id": "fr-b1-day30r-005",
+   "fr": "Nous souhaiterions parler au directeur.",
+   "ar": "نتمنى نتكلم مع المدير",
+   "bytes": 19968
   },
   {
    "line": 6,
    "file": "day30-line006.mp3",
-   "sentence_id": "fr-b1-day30-s06",
-   "fr": "Il faut que tu continues à pratiquer tous les jours.",
-   "ar": "لازم تكملي تتمرني كل يوم",
-   "bytes": 21888
+   "sentence_id": "fr-b1-day30r-006",
+   "fr": "Vous devriez consulter un spécialiste.",
+   "ar": "المفروض تروح لأخصائي",
+   "bytes": 22464
   },
   {
    "line": 7,
    "file": "day30-line007.mp3",
-   "sentence_id": "fr-b1-day30-s07",
-   "fr": "Je regarde des films en français en lisant les sous-titres.",
-   "ar": "بتفرج على أفلام فرنساوي وأنا بقرا الترجمة",
-   "bytes": 28608
+   "sentence_id": "fr-b1-day30r-007",
+   "fr": "J'aimerais réserver une chambre pour trois nuits.",
+   "ar": "كنت عايز أحجز أوضة لتلات ليالي",
+   "bytes": 23232
   },
   {
    "line": 8,
    "file": "day30-line008.mp3",
-   "sentence_id": "fr-b1-day30-s08",
-   "fr": "C'est une bonne méthode. Moi, j'écoute des podcasts.",
-   "ar": "طريقة كويسة. أنا بسمع بودكاست",
-   "bytes": 26112
+   "sentence_id": "fr-b1-day30r-008",
+   "fr": "Jour 2 : Le subjonctif présent.",
+   "ar": "اليوم 2 : المضارع الشرطي",
+   "bytes": 21888
   },
   {
    "line": 9,
    "file": "day30-line009.mp3",
-   "sentence_id": "fr-b1-day30-s09",
-   "fr": "Si on avait commencé plus tôt, on parlerait déjà couramment.",
-   "ar": "لو كنا بدأنا بدري كنا بنتكلم بطلاقة",
-   "bytes": 27648
+   "sentence_id": "fr-b1-day30r-009",
+   "fr": "Je veux que tu viennes avec nous.",
+   "ar": "عايزك تيجي معانا",
+   "bytes": 20352
   },
   {
    "line": 10,
    "file": "day30-line010.mp3",
-   "sentence_id": "fr-b1-day30-s10",
-   "fr": "Peut-être, mais nous avons fait du chemin.",
-   "ar": "يمكن، بس قطعنا مشوار",
-   "bytes": 19392
+   "sentence_id": "fr-b1-day30r-010",
+   "fr": "Elle a peur que ce soit trop tard.",
+   "ar": "خايفة إن الوقت يكون فات",
+   "bytes": 16512
   },
   {
    "line": 11,
    "file": "day30-line011.mp3",
-   "sentence_id": "fr-b1-day30-s11",
-   "fr": "Quand nous aurons fini le niveau suivant, nous pourrons voyager.",
-   "ar": "لما نخلص المستوى الجاي هنقدر نسافر",
-   "bytes": 29568
+   "sentence_id": "fr-b1-day30r-011",
+   "fr": "Il faut que tu fasses tes devoirs avant de jouer.",
+   "ar": "لازم تعمل واجبك قبل ما تلعب",
+   "bytes": 23808
   },
   {
    "line": 12,
    "file": "day30-line012.mp3",
-   "sentence_id": "fr-b1-day30-s12",
-   "fr": "Je voudrais passer l'examen officiel, un jour.",
-   "ar": "عايز أدخل الامتحان الرسمي يوم",
-   "bytes": 22848
+   "sentence_id": "fr-b1-day30r-012",
+   "fr": "Je suis content que tu aies réussi.",
+   "ar": "مبسوط إنك نجحت",
+   "bytes": 18624
   },
   {
    "line": 13,
    "file": "day30-line013.mp3",
-   "sentence_id": "fr-b1-day30-s13",
-   "fr": "Ce serait génial. Tu sais quand il a lieu ?",
-   "ar": "ده يبقى رائع. عارف بيبقى إمتى؟",
-   "bytes": 23232
+   "sentence_id": "fr-b1-day30r-013",
+   "fr": "Jour 3 : Les pronoms relatifs qui et que.",
+   "ar": "اليوم 3 : الضمائر الموصولة",
+   "bytes": 34944
   },
   {
    "line": 14,
    "file": "day30-line014.mp3",
-   "sentence_id": "fr-b1-day30-s14",
-   "fr": "Il paraît qu'il y a une session en juin.",
-   "ar": "يظهر في دورة في يونيو",
-   "bytes": 16512
+   "sentence_id": "fr-b1-day30r-014",
+   "fr": "Le livre que j'ai lu était passionnant.",
+   "ar": "الكتاب اللي قريته كان ممتع",
+   "bytes": 22848
   },
   {
    "line": 15,
    "file": "day30-line015.mp3",
-   "sentence_id": "fr-b1-day30-s15",
-   "fr": "On pourrait s'inscrire ensemble.",
-   "ar": "ممكن نسجل مع بعض",
-   "bytes": 15744
+   "sentence_id": "fr-b1-day30r-015",
+   "fr": "Le film que nous avons vu hier m'a plu.",
+   "ar": "الفيلم اللي شفناه امبارح عجبني",
+   "bytes": 26304
   },
   {
    "line": 16,
    "file": "day30-line016.mp3",
-   "sentence_id": "fr-b1-day30-s16",
-   "fr": "Bonne idée. Je regarderai les démarches demain.",
-   "ar": "فكرة كويسة. هشوف الإجراءات بكره",
-   "bytes": 23232
+   "sentence_id": "fr-b1-day30r-016",
+   "fr": "La ville que tu cherches est loin d'ici.",
+   "ar": "المدينة اللي بتدور عليها بعيدة من هنا",
+   "bytes": 22272
   },
   {
    "line": 17,
    "file": "day30-line017.mp3",
-   "sentence_id": "fr-b1-day30-s17",
-   "fr": "N'oublie pas qu'il faut un justificatif.",
-   "ar": "ماتنساش إن لازم إثبات",
-   "bytes": 19584
+   "sentence_id": "fr-b1-day30r-017",
+   "fr": "La robe que tu portes est magnifique.",
+   "ar": "الفستان اللي لابساه جميل",
+   "bytes": 22272
   },
   {
    "line": 18,
    "file": "day30-line018.mp3",
-   "sentence_id": "fr-b1-day30-s18",
-   "fr": "Je sais, je préparerai tous les documents.",
-   "ar": "عارف، هجهز كل الورق",
-   "bytes": 22464
+   "sentence_id": "fr-b1-day30r-018",
+   "fr": "Jour 4 : Les pronoms dont et où.",
+   "ar": "اليوم 4 : الضمائر الموصولة المركبة",
+   "bytes": 26688
   },
   {
    "line": 19,
    "file": "day30-line019.mp3",
-   "sentence_id": "fr-b1-day30-s19",
-   "fr": "Le niveau quatre sera plus difficile, non ?",
-   "ar": "المستوى الرابع هيبقى أصعب، مش كده؟",
-   "bytes": 21888
+   "sentence_id": "fr-b1-day30r-019",
+   "fr": "C'est la ville où je suis né.",
+   "ar": "دي المدينة اللي اتولدت فيها",
+   "bytes": 16704
   },
   {
    "line": 20,
    "file": "day30-line020.mp3",
-   "sentence_id": "fr-b1-day30-s20",
-   "fr": "Oui, mais nous avons de bonnes bases.",
-   "ar": "أيوه، بس عندنا أساس كويس",
-   "bytes": 21888
+   "sentence_id": "fr-b1-day30r-020",
+   "fr": "C'est un film dont tout le monde parle.",
+   "ar": "ده فيلم الكل بيتكلم عنه",
+   "bytes": 20352
   },
   {
    "line": 21,
    "file": "day30-line021.mp3",
-   "sentence_id": "fr-b1-day30-s21",
-   "fr": "On révisera ensemble chaque semaine.",
-   "ar": "هنراجع مع بعض كل أسبوع",
-   "bytes": 18048
+   "sentence_id": "fr-b1-day30r-021",
+   "fr": "Ce dont j'ai envie, c'est de repos.",
+   "ar": "اللي نفسي فيه هو الراحة",
+   "bytes": 21312
   },
   {
    "line": 22,
    "file": "day30-line022.mp3",
-   "sentence_id": "fr-b1-day30-s22",
-   "fr": "D'accord. Qu'est-ce que tu feras ce week-end ?",
-   "ar": "ماشي. هتعملي إيه الويك إند؟",
-   "bytes": 25344
+   "sentence_id": "fr-b1-day30r-022",
+   "fr": "Le jour où il est parti, il pleuvait.",
+   "ar": "اليوم اللي مشي فيه كانت بتمطر",
+   "bytes": 23424
   },
   {
    "line": 23,
    "file": "day30-line023.mp3",
-   "sentence_id": "fr-b1-day30-s23",
-   "fr": "Je me reposerai. J'en ai bien besoin.",
-   "ar": "هرتاح. محتاجة ده أوي",
-   "bytes": 22848
+   "sentence_id": "fr-b1-day30r-023",
+   "fr": "Jour 5 : Le plus-que-parfait.",
+   "ar": "اليوم 5 : الماضي البعيد",
+   "bytes": 26304
   },
   {
    "line": 24,
    "file": "day30-line024.mp3",
-   "sentence_id": "fr-b1-day30-s24",
-   "fr": "Tu l'as bien mérité, bravo !",
-   "ar": "تستاهلي، برافو!",
-   "bytes": 18432
+   "sentence_id": "fr-b1-day30r-024",
+   "fr": "J'avais déjà mangé quand tu as appelé.",
+   "ar": "كنت أكلت خلاص لما اتصلت",
+   "bytes": 19968
   },
   {
    "line": 25,
    "file": "day30-line025.mp3",
-   "sentence_id": "fr-b1-day30-s25",
-   "fr": "Toi aussi. À bientôt pour la suite !",
-   "ar": "وإنت كمان. نشوفك قريب للباقي!",
+   "sentence_id": "fr-b1-day30r-025",
+   "fr": "Tu avais oublié ton portefeuille chez moi.",
+   "ar": "كنت نسيت محفظتك عندي",
+   "bytes": 21312
+  },
+  {
+   "line": 26,
+   "file": "day30-line026.mp3",
+   "sentence_id": "fr-b1-day30r-026",
+   "fr": "Après qu'il avait mangé, il est sorti.",
+   "ar": "بعد ما كان أكل، خرج",
+   "bytes": 22464
+  },
+  {
+   "line": 27,
+   "file": "day30-line027.mp3",
+   "sentence_id": "fr-b1-day30r-027",
+   "fr": "Nous avions fini le travail avant midi.",
+   "ar": "كنا خلصنا الشغل قبل الضهر",
+   "bytes": 25728
+  },
+  {
+   "line": 28,
+   "file": "day30-line028.mp3",
+   "sentence_id": "fr-b1-day30r-028",
+   "fr": "Jour 7 : Le discours indirect.",
+   "ar": "اليوم 7 : الكلام المنقول",
+   "bytes": 25152
+  },
+  {
+   "line": 29,
+   "file": "day30-line029.mp3",
+   "sentence_id": "fr-b1-day30r-029",
+   "fr": "Elle m'a demandé où j'habitais.",
+   "ar": "سألتني أنا ساكن فين",
+   "bytes": 17472
+  },
+  {
+   "line": 30,
+   "file": "day30-line030.mp3",
+   "sentence_id": "fr-b1-day30r-030",
+   "fr": "Il a expliqué que le train était annulé.",
+   "ar": "شرح إن القطر اتلغى",
+   "bytes": 22272
+  },
+  {
+   "line": 31,
+   "file": "day30-line031.mp3",
+   "sentence_id": "fr-b1-day30r-031",
+   "fr": "Il a répété qu'il n'avait rien vu.",
+   "ar": "كرر إنه ماشافش حاجة",
+   "bytes": 20928
+  },
+  {
+   "line": 32,
+   "file": "day30-line032.mp3",
+   "sentence_id": "fr-b1-day30r-032",
+   "fr": "Il demande si nous sommes prêts.",
+   "ar": "بيسأل لو إحنا جاهزين",
+   "bytes": 16512
+  },
+  {
+   "line": 33,
+   "file": "day30-line033.mp3",
+   "sentence_id": "fr-b1-day30r-033",
+   "fr": "Jour 8 : Le gérondif.",
+   "ar": "اليوم 8 : المصدر الحالي",
+   "bytes": 22848
+  },
+  {
+   "line": 34,
+   "file": "day30-line034.mp3",
+   "sentence_id": "fr-b1-day30r-034",
+   "fr": "J'ai appris le français en écoutant des podcasts.",
+   "ar": "اتعلمت فرنساوي وأنا بسمع بودكاست",
+   "bytes": 27072
+  },
+  {
+   "line": 35,
+   "file": "day30-line035.mp3",
+   "sentence_id": "fr-b1-day30r-035",
+   "fr": "Ne parle pas en conduisant.",
+   "ar": "ماتتكلمش وإنت سايق",
+   "bytes": 16704
+  },
+  {
+   "line": 36,
+   "file": "day30-line036.mp3",
+   "sentence_id": "fr-b1-day30r-036",
+   "fr": "En arrivant, j'ai appelé ma mère.",
+   "ar": "لما وصلت كلمت أمي",
+   "bytes": 19392
+  },
+  {
+   "line": 37,
+   "file": "day30-line037.mp3",
+   "sentence_id": "fr-b1-day30r-037",
+   "fr": "En travaillant dur, tu réussiras.",
+   "ar": "لو اشتغلت جامد هتنجح",
+   "bytes": 22848
+  },
+  {
+   "line": 38,
+   "file": "day30-line038.mp3",
+   "sentence_id": "fr-b1-day30r-038",
+   "fr": "Jour 9 : La voix passive.",
+   "ar": "اليوم 9 : المبني للمجهول",
+   "bytes": 23424
+  },
+  {
+   "line": 39,
+   "file": "day30-line039.mp3",
+   "sentence_id": "fr-b1-day30r-039",
+   "fr": "La porte est fermée à dix heures.",
+   "ar": "الباب بيتقفل الساعة عشرة",
+   "bytes": 21312
+  },
+  {
+   "line": 40,
+   "file": "day30-line040.mp3",
+   "sentence_id": "fr-b1-day30r-040",
+   "fr": "Le pont est construit depuis longtemps.",
+   "ar": "الكوبري متبني من زمان",
+   "bytes": 20928
+  },
+  {
+   "line": 41,
+   "file": "day30-line041.mp3",
+   "sentence_id": "fr-b1-day30r-041",
+   "fr": "Le match a été annulé à cause de la pluie.",
+   "ar": "الماتش اتلغى بسبب المطر",
+   "bytes": 22272
+  },
+  {
+   "line": 42,
+   "file": "day30-line042.mp3",
+   "sentence_id": "fr-b1-day30r-042",
+   "fr": "Les résultats seront publiés lundi.",
+   "ar": "النتايج هتتنشر يوم الاتنين",
+   "bytes": 20928
+  },
+  {
+   "line": 43,
+   "file": "day30-line043.mp3",
+   "sentence_id": "fr-b1-day30r-043",
+   "fr": "Jour 10 : La cause et la conséquence.",
+   "ar": "اليوم 10 : السبب والنتيجة",
+   "bytes": 33792
+  },
+  {
+   "line": 44,
+   "file": "day30-line044.mp3",
+   "sentence_id": "fr-b1-day30r-044",
+   "fr": "Il est malade, donc il ne viendra pas.",
+   "ar": "هو عيان، فمش هييجي",
    "bytes": 21888
+  },
+  {
+   "line": 45,
+   "file": "day30-line045.mp3",
+   "sentence_id": "fr-b1-day30r-045",
+   "fr": "Puisque tu es là, aide-moi.",
+   "ar": "بما إنك هنا، ساعدني",
+   "bytes": 15744
+  },
+  {
+   "line": 46,
+   "file": "day30-line046.mp3",
+   "sentence_id": "fr-b1-day30r-046",
+   "fr": "Je n'ai pas pu venir en raison d'un problème.",
+   "ar": "ماقدرتش أجي بسبب مشكلة",
+   "bytes": 22272
+  },
+  {
+   "line": 47,
+   "file": "day30-line047.mp3",
+   "sentence_id": "fr-b1-day30r-047",
+   "fr": "Grâce à ton aide, j'ai terminé à temps.",
+   "ar": "بفضل مساعدتك خلصت في الميعاد",
+   "bytes": 20544
+  },
+  {
+   "line": 48,
+   "file": "day30-line048.mp3",
+   "sentence_id": "fr-b1-day30r-048",
+   "fr": "Jour 11 : L'opposition et la concession.",
+   "ar": "اليوم 11 : التناقض",
+   "bytes": 33024
+  },
+  {
+   "line": 49,
+   "file": "day30-line049.mp3",
+   "sentence_id": "fr-b1-day30r-049",
+   "fr": "Bien qu'elle soit fatiguée, elle continue.",
+   "ar": "رغم إنها تعبانة، بتكمل",
+   "bytes": 23424
+  },
+  {
+   "line": 50,
+   "file": "day30-line050.mp3",
+   "sentence_id": "fr-b1-day30r-050",
+   "fr": "Même s'il est jeune, il est très sérieux.",
+   "ar": "حتى لو هو صغير، جاد جداً",
+   "bytes": 25344
+  },
+  {
+   "line": 51,
+   "file": "day30-line051.mp3",
+   "sentence_id": "fr-b1-day30r-051",
+   "fr": "Contrairement à lui, je préfère le calme.",
+   "ar": "عكسه، أنا بفضل الهدوء",
+   "bytes": 24192
+  },
+  {
+   "line": 52,
+   "file": "day30-line052.mp3",
+   "sentence_id": "fr-b1-day30r-052",
+   "fr": "Il travaille beaucoup, pourtant il gagne peu.",
+   "ar": "بيشتغل كتير ومع كده بيكسب قليل",
+   "bytes": 30528
+  },
+  {
+   "line": 53,
+   "file": "day30-line053.mp3",
+   "sentence_id": "fr-b1-day30r-053",
+   "fr": "Jour 13 : Le futur antérieur.",
+   "ar": "اليوم 13 : المستقبل السابق",
+   "bytes": 27072
+  },
+  {
+   "line": 54,
+   "file": "day30-line054.mp3",
+   "sentence_id": "fr-b1-day30r-054",
+   "fr": "Demain à midi, il aura terminé son rapport.",
+   "ar": "بكره الضهر هيكون خلص التقرير",
+   "bytes": 28992
+  },
+  {
+   "line": 55,
+   "file": "day30-line055.mp3",
+   "sentence_id": "fr-b1-day30r-055",
+   "fr": "Quand il aura compris, il sera content.",
+   "ar": "لما يفهم هيبقى مبسوط",
+   "bytes": 26304
+  },
+  {
+   "line": 56,
+   "file": "day30-line056.mp3",
+   "sentence_id": "fr-b1-day30r-056",
+   "fr": "Une fois qu'ils seront rentrés, on dînera.",
+   "ar": "بعد ما يرجعوا هنتعشى",
+   "bytes": 21888
+  },
+  {
+   "line": 57,
+   "file": "day30-line057.mp3",
+   "sentence_id": "fr-b1-day30r-057",
+   "fr": "Elle sera partie avant ton arrivée.",
+   "ar": "هتكون مشيت قبل ما توصل",
+   "bytes": 20352
+  },
+  {
+   "line": 58,
+   "file": "day30-line058.mp3",
+   "sentence_id": "fr-b1-day30r-058",
+   "fr": "Jour 14 : L'hypothèse avec si.",
+   "ar": "اليوم 14 : الفرضية",
+   "bytes": 27264
+  },
+  {
+   "line": 59,
+   "file": "day30-line059.mp3",
+   "sentence_id": "fr-b1-day30r-059",
+   "fr": "Si tu étais à ma place, que ferais-tu ?",
+   "ar": "لو كنت مكاني هتعمل إيه؟",
+   "bytes": 23808
+  },
+  {
+   "line": 60,
+   "file": "day30-line060.mp3",
+   "sentence_id": "fr-b1-day30r-060",
+   "fr": "Si j'avais su, je n'aurais pas accepté.",
+   "ar": "لو كنت أعرف ماكنتش وافقت",
+   "bytes": 23232
+  },
+  {
+   "line": 61,
+   "file": "day30-line061.mp3",
+   "sentence_id": "fr-b1-day30r-061",
+   "fr": "Si on partait plus tôt, on éviterait les embouteillages.",
+   "ar": "لو مشينا بدري هنتجنب الزحمة",
+   "bytes": 28224
+  },
+  {
+   "line": 62,
+   "file": "day30-line062.mp3",
+   "sentence_id": "fr-b1-day30r-062",
+   "fr": "Si elle savait, elle serait furieuse.",
+   "ar": "لو كانت تعرف كانت هتتجنن",
+   "bytes": 24384
+  },
+  {
+   "line": 63,
+   "file": "day30-line063.mp3",
+   "sentence_id": "fr-b1-day30r-063",
+   "fr": "Jour 15 : Les pronoms doubles.",
+   "ar": "اليوم 15 : الضمائر المزدوجة",
+   "bytes": 22464
+  },
+  {
+   "line": 64,
+   "file": "day30-line064.mp3",
+   "sentence_id": "fr-b1-day30r-064",
+   "fr": "Elle lui a donné la clé. Elle la lui a donnée.",
+   "ar": "إدتله المفتاح. إدتهوله",
+   "bytes": 28992
+  },
+  {
+   "line": 65,
+   "file": "day30-line065.mp3",
+   "sentence_id": "fr-b1-day30r-065",
+   "fr": "Donne-le-moi, s'il te plaît.",
+   "ar": "إديهولي لو سمحت",
+   "bytes": 15552
+  },
+  {
+   "line": 66,
+   "file": "day30-line066.mp3",
+   "sentence_id": "fr-b1-day30r-066",
+   "fr": "Montre-la-lui !",
+   "ar": "وريهالو!",
+   "bytes": 11328
+  },
+  {
+   "line": 67,
+   "file": "day30-line067.mp3",
+   "sentence_id": "fr-b1-day30r-067",
+   "fr": "Il nous en a parlé hier.",
+   "ar": "كلمنا عنه امبارح",
+   "bytes": 16704
+  },
+  {
+   "line": 68,
+   "file": "day30-line068.mp3",
+   "sentence_id": "fr-b1-day30r-068",
+   "fr": "Jour 16 : Débattre et argumenter.",
+   "ar": "اليوم 16 : النقاش",
+   "bytes": 26304
+  },
+  {
+   "line": 69,
+   "file": "day30-line069.mp3",
+   "sentence_id": "fr-b1-day30r-069",
+   "fr": "Certes, c'est cher, mais la qualité est bonne.",
+   "ar": "صحيح غالي، بس الجودة كويسة",
+   "bytes": 28224
+  },
+  {
+   "line": 70,
+   "file": "day30-line070.mp3",
+   "sentence_id": "fr-b1-day30r-070",
+   "fr": "Par exemple, regardez ce qui s'est passé l'an dernier.",
+   "ar": "مثلاً بصوا اللي حصل السنة اللي فاتت",
+   "bytes": 25152
+  },
+  {
+   "line": 71,
+   "file": "day30-line071.mp3",
+   "sentence_id": "fr-b1-day30r-071",
+   "fr": "Vous avez raison sur ce point.",
+   "ar": "معاكم حق في النقطة دي",
+   "bytes": 17088
+  },
+  {
+   "line": 72,
+   "file": "day30-line072.mp3",
+   "sentence_id": "fr-b1-day30r-072",
+   "fr": "Ce n'est pas si simple que ça.",
+   "ar": "مش بالبساطة دي",
+   "bytes": 17472
+  },
+  {
+   "line": 73,
+   "file": "day30-line073.mp3",
+   "sentence_id": "fr-b1-day30r-073",
+   "fr": "Jour 17 : Un entretien d'embauche.",
+   "ar": "اليوم 17 : المقابلة الوظيفية",
+   "bytes": 24384
+  },
+  {
+   "line": 74,
+   "file": "day30-line074.mp3",
+   "sentence_id": "fr-b1-day30r-074",
+   "fr": "J'ai cinq ans d'expérience dans la vente.",
+   "ar": "عندي خمس سنين خبرة في المبيعات",
+   "bytes": 19968
+  },
+  {
+   "line": 75,
+   "file": "day30-line075.mp3",
+   "sentence_id": "fr-b1-day30r-075",
+   "fr": "Quel est le salaire proposé ?",
+   "ar": "إيه المرتب المعروض؟",
+   "bytes": 17472
+  },
+  {
+   "line": 76,
+   "file": "day30-line076.mp3",
+   "sentence_id": "fr-b1-day30r-076",
+   "fr": "Je vous enverrai mon CV par mail.",
+   "ar": "هبعتلكم سيرتي الذاتية بالإيميل",
+   "bytes": 21312
+  },
+  {
+   "line": 77,
+   "file": "day30-line077.mp3",
+   "sentence_id": "fr-b1-day30r-077",
+   "fr": "Pourquoi voulez-vous travailler chez nous ?",
+   "ar": "ليه عايز تشتغل عندنا؟",
+   "bytes": 18048
+  },
+  {
+   "line": 78,
+   "file": "day30-line078.mp3",
+   "sentence_id": "fr-b1-day30r-078",
+   "fr": "Jour 19 : Les imprévus en voyage.",
+   "ar": "اليوم 19 : مشاكل السفر",
+   "bytes": 33792
+  },
+  {
+   "line": 79,
+   "file": "day30-line079.mp3",
+   "sentence_id": "fr-b1-day30r-079",
+   "fr": "Notre vol a été retardé de trois heures.",
+   "ar": "رحلتنا اتأخرت تلات ساعات",
+   "bytes": 28608
+  },
+  {
+   "line": 80,
+   "file": "day30-line080.mp3",
+   "sentence_id": "fr-b1-day30r-080",
+   "fr": "Nous avons raté la correspondance.",
+   "ar": "فاتنا الترانزيت",
+   "bytes": 18432
+  },
+  {
+   "line": 81,
+   "file": "day30-line081.mp3",
+   "sentence_id": "fr-b1-day30r-081",
+   "fr": "Je voudrais changer de l'argent.",
+   "ar": "عايز أصرف فلوس",
+   "bytes": 19008
+  },
+  {
+   "line": 82,
+   "file": "day30-line082.mp3",
+   "sentence_id": "fr-b1-day30r-082",
+   "fr": "La voiture est tombée en panne sur l'autoroute.",
+   "ar": "العربية عطلت على الطريق السريع",
+   "bytes": 24384
+  },
+  {
+   "line": 83,
+   "file": "day30-line083.mp3",
+   "sentence_id": "fr-b1-day30r-083",
+   "fr": "Jour 20 : La santé et le mode de vie.",
+   "ar": "اليوم 20 : الصحة ونمط الحياة",
+   "bytes": 26304
+  },
+  {
+   "line": 84,
+   "file": "day30-line084.mp3",
+   "sentence_id": "fr-b1-day30r-084",
+   "fr": "Il faut manger équilibré pour rester en forme.",
+   "ar": "لازم تاكل صحي عشان تفضل في لياقتك",
+   "bytes": 28032
+  },
+  {
+   "line": 85,
+   "file": "day30-line085.mp3",
+   "sentence_id": "fr-b1-day30r-085",
+   "fr": "Je me sens beaucoup mieux aujourd'hui.",
+   "ar": "حاسس بتحسن كبير النهارده",
+   "bytes": 19008
+  },
+  {
+   "line": 86,
+   "file": "day30-line086.mp3",
+   "sentence_id": "fr-b1-day30r-086",
+   "fr": "Marcher trente minutes par jour fait du bien.",
+   "ar": "المشي تلاتين دقيقة في اليوم مفيد",
+   "bytes": 24768
+  },
+  {
+   "line": 87,
+   "file": "day30-line087.mp3",
+   "sentence_id": "fr-b1-day30r-087",
+   "fr": "Elle a arrêté de fumer il y a un an.",
+   "ar": "بطلت تدخن من سنة",
+   "bytes": 20352
+  },
+  {
+   "line": 88,
+   "file": "day30-line088.mp3",
+   "sentence_id": "fr-b1-day30r-088",
+   "fr": "Jour 21 : L'environnement.",
+   "ar": "اليوم 21 : البيئة",
+   "bytes": 23232
+  },
+  {
+   "line": 89,
+   "file": "day30-line089.mp3",
+   "sentence_id": "fr-b1-day30r-089",
+   "fr": "Il faut trier les déchets.",
+   "ar": "لازم نفرز الزبالة",
+   "bytes": 17088
+  },
+  {
+   "line": 90,
+   "file": "day30-line090.mp3",
+   "sentence_id": "fr-b1-day30r-090",
+   "fr": "Utilisons plus les énergies renouvelables.",
+   "ar": "نستخدم الطاقة المتجددة أكتر",
+   "bytes": 23808
+  },
+  {
+   "line": 91,
+   "file": "day30-line091.mp3",
+   "sentence_id": "fr-b1-day30r-091",
+   "fr": "Planter des arbres aide à lutter contre la pollution.",
+   "ar": "زراعة الشجر بتساعد في مكافحة التلوث",
+   "bytes": 28992
+  },
+  {
+   "line": 92,
+   "file": "day30-line092.mp3",
+   "sentence_id": "fr-b1-day30r-092",
+   "fr": "Je prends le vélo pour réduire mon empreinte carbone.",
+   "ar": "باخد العجلة عشان أقلل بصمتي الكربونية",
+   "bytes": 27072
+  },
+  {
+   "line": 93,
+   "file": "day30-line093.mp3",
+   "sentence_id": "fr-b1-day30r-093",
+   "fr": "Jour 22 : Les médias et internet.",
+   "ar": "اليوم 22 : الإعلام والإنترنت",
+   "bytes": 28224
+  },
+  {
+   "line": 94,
+   "file": "day30-line094.mp3",
+   "sentence_id": "fr-b1-day30r-094",
+   "fr": "Les réseaux sociaux prennent beaucoup de temps.",
+   "ar": "السوشيال ميديا بتاخد وقت كتير",
+   "bytes": 23424
+  },
+  {
+   "line": 95,
+   "file": "day30-line095.mp3",
+   "sentence_id": "fr-b1-day30r-095",
+   "fr": "Je me suis abonné à sa chaîne.",
+   "ar": "اشتركت في قناته",
+   "bytes": 16704
+  },
+  {
+   "line": 96,
+   "file": "day30-line096.mp3",
+   "sentence_id": "fr-b1-day30r-096",
+   "fr": "Peux-tu partager le lien avec moi ?",
+   "ar": "ممكن تبعتلي اللينك؟",
+   "bytes": 17088
+  },
+  {
+   "line": 97,
+   "file": "day30-line097.mp3",
+   "sentence_id": "fr-b1-day30r-097",
+   "fr": "Elle regarde le journal télévisé tous les soirs.",
+   "ar": "بتتفرج على نشرة الأخبار كل ليلة",
+   "bytes": 27072
+  },
+  {
+   "line": 98,
+   "file": "day30-line098.mp3",
+   "sentence_id": "fr-b1-day30r-098",
+   "fr": "Jour 23 : Les démarches administratives.",
+   "ar": "اليوم 23 : الإدارة والأوراق",
+   "bytes": 27648
+  },
+  {
+   "line": 99,
+   "file": "day30-line099.mp3",
+   "sentence_id": "fr-b1-day30r-099",
+   "fr": "Il faut remplir ce formulaire.",
+   "ar": "لازم تملا الاستمارة دي",
+   "bytes": 20544
+  },
+  {
+   "line": 100,
+   "file": "day30-line100.mp3",
+   "sentence_id": "fr-b1-day30r-100",
+   "fr": "J'ai besoin d'un justificatif de domicile.",
+   "ar": "محتاج إثبات سكن",
+   "bytes": 23808
+  },
+  {
+   "line": 101,
+   "file": "day30-line101.mp3",
+   "sentence_id": "fr-b1-day30r-101",
+   "fr": "Signez ici, s'il vous plaît.",
+   "ar": "وقع هنا لو سمحت",
+   "bytes": 18048
+  },
+  {
+   "line": 102,
+   "file": "day30-line102.mp3",
+   "sentence_id": "fr-b1-day30r-102",
+   "fr": "Prenez un numéro et attendez votre tour.",
+   "ar": "خد رقم واستنى دورك",
+   "bytes": 26112
+  },
+  {
+   "line": 103,
+   "file": "day30-line103.mp3",
+   "sentence_id": "fr-b1-day30r-103",
+   "fr": "Jour 25 : La culture et les sorties.",
+   "ar": "اليوم 25 : الثقافة والخروج",
+   "bytes": 29952
+  },
+  {
+   "line": 104,
+   "file": "day30-line104.mp3",
+   "sentence_id": "fr-b1-day30r-104",
+   "fr": "Je voudrais deux places pour le concert.",
+   "ar": "عايز تذكرتين للحفلة",
+   "bytes": 21888
+  },
+  {
+   "line": 105,
+   "file": "day30-line105.mp3",
+   "sentence_id": "fr-b1-day30r-105",
+   "fr": "Tu as lu la critique de ce film ?",
+   "ar": "قريت نقد الفيلم ده؟",
+   "bytes": 17664
+  },
+  {
+   "line": 106,
+   "file": "day30-line106.mp3",
+   "sentence_id": "fr-b1-day30r-106",
+   "fr": "Nous avons visité le château en famille.",
+   "ar": "زرنا القصر مع العيلة",
+   "bytes": 28224
+  },
+  {
+   "line": 107,
+   "file": "day30-line107.mp3",
+   "sentence_id": "fr-b1-day30r-107",
+   "fr": "Ce roman a reçu un prix littéraire.",
+   "ar": "الرواية دي خدت جايزة أدبية",
+   "bytes": 25152
+  },
+  {
+   "line": 108,
+   "file": "day30-line108.mp3",
+   "sentence_id": "fr-b1-day30r-108",
+   "fr": "Jour 26 : Les études.",
+   "ar": "اليوم 26 : الدراسة",
+   "bytes": 25728
+  },
+  {
+   "line": 109,
+   "file": "day30-line109.mp3",
+   "sentence_id": "fr-b1-day30r-109",
+   "fr": "Elle étudie la médecine à l'université.",
+   "ar": "بتدرس طب في الجامعة",
+   "bytes": 24768
+  },
+  {
+   "line": 110,
+   "file": "day30-line110.mp3",
+   "sentence_id": "fr-b1-day30r-110",
+   "fr": "Nous travaillons en groupe sur un projet.",
+   "ar": "بنشتغل في مجموعة على مشروع",
+   "bytes": 19968
+  },
+  {
+   "line": 111,
+   "file": "day30-line111.mp3",
+   "sentence_id": "fr-b1-day30r-111",
+   "fr": "Elle a échoué à l'examen, mais elle réessaiera.",
+   "ar": "سقطت في الامتحان، بس هتحاول تاني",
+   "bytes": 25344
+  },
+  {
+   "line": 112,
+   "file": "day30-line112.mp3",
+   "sentence_id": "fr-b1-day30r-112",
+   "fr": "J'ai rendu mon devoir en retard.",
+   "ar": "سلمت الواجب متأخر",
+   "bytes": 20544
+  },
+  {
+   "line": 113,
+   "file": "day30-line113.mp3",
+   "sentence_id": "fr-b1-day30r-113",
+   "fr": "Jour 27 : Les relations et les émotions.",
+   "ar": "اليوم 27 : العلاقات والمشاعر",
+   "bytes": 32448
+  },
+  {
+   "line": 114,
+   "file": "day30-line114.mp3",
+   "sentence_id": "fr-b1-day30r-114",
+   "fr": "Elle était déçue par sa réponse.",
+   "ar": "كانت متضايقة من رده",
+   "bytes": 20928
+  },
+  {
+   "line": 115,
+   "file": "day30-line115.mp3",
+   "sentence_id": "fr-b1-day30r-115",
+   "fr": "Je me sens seul depuis son départ.",
+   "ar": "حاسس بالوحدة من ساعة ما سافر",
+   "bytes": 19584
+  },
+  {
+   "line": 116,
+   "file": "day30-line116.mp3",
+   "sentence_id": "fr-b1-day30r-116",
+   "fr": "Fais-moi confiance, je ne dirai rien.",
+   "ar": "ثق فيا، مش هقول حاجة",
+   "bytes": 21312
+  },
+  {
+   "line": 117,
+   "file": "day30-line117.mp3",
+   "sentence_id": "fr-b1-day30r-117",
+   "fr": "Il m'a manqué pendant son voyage.",
+   "ar": "وحشني وهو مسافر",
+   "bytes": 18432
+  },
+  {
+   "line": 118,
+   "file": "day30-line118.mp3",
+   "sentence_id": "fr-b1-day30r-118",
+   "fr": "Jour 28 : L'argent et la banque.",
+   "ar": "اليوم 28 : المال والبنك",
+   "bytes": 29952
+  },
+  {
+   "line": 119,
+   "file": "day30-line119.mp3",
+   "sentence_id": "fr-b1-day30r-119",
+   "fr": "Je dois retirer de l'argent au distributeur.",
+   "ar": "لازم أسحب فلوس من الماكينة",
+   "bytes": 23424
+  },
+  {
+   "line": 120,
+   "file": "day30-line120.mp3",
+   "sentence_id": "fr-b1-day30r-120",
+   "fr": "Ce prix est trop élevé pour mon budget.",
+   "ar": "السعر ده عالي على ميزانيتي",
+   "bytes": 20928
+  },
+  {
+   "line": 121,
+   "file": "day30-line121.mp3",
+   "sentence_id": "fr-b1-day30r-121",
+   "fr": "J'ai dépensé tout mon salaire ce mois-ci.",
+   "ar": "صرفت مرتبي كله الشهر ده",
+   "bytes": 22464
+  },
+  {
+   "line": 122,
+   "file": "day30-line122.mp3",
+   "sentence_id": "fr-b1-day30r-122",
+   "fr": "Il faut payer le loyer avant le cinq.",
+   "ar": "لازم ندفع الإيجار قبل الخمسة",
+   "bytes": 24384
+  },
+  {
+   "line": 123,
+   "file": "day30-line123.mp3",
+   "sentence_id": "fr-b1-day30r-123",
+   "fr": "Jour 29 : Révision du niveau.",
+   "ar": "اليوم 29 : المراجعة",
+   "bytes": 27648
+  },
+  {
+   "line": 124,
+   "file": "day30-line124.mp3",
+   "sentence_id": "fr-b1-day30r-124",
+   "fr": "Le film que nous avons vu m'a beaucoup plu.",
+   "ar": "الفيلم اللي شفناه عجبني أوي",
+   "bytes": 27072
+  },
+  {
+   "line": 125,
+   "file": "day30-line125.mp3",
+   "sentence_id": "fr-b1-day30r-125",
+   "fr": "Ce livre a été écrit il y a dix ans.",
+   "ar": "الكتاب ده اتكتب من عشر سنين",
+   "bytes": 22464
+  },
+  {
+   "line": 126,
+   "file": "day30-line126.mp3",
+   "sentence_id": "fr-b1-day30r-126",
+   "fr": "Dès qu'il aura fini, il t'appellera.",
+   "ar": "أول ما يخلص هيكلمك",
+   "bytes": 20928
+  },
+  {
+   "line": 127,
+   "file": "day30-line127.mp3",
+   "sentence_id": "fr-b1-day30r-127",
+   "fr": "Si j'avais le temps, je voyagerais plus.",
+   "ar": "لو معايا وقت كنت سافرت أكتر",
+   "bytes": 23424
+  },
+  {
+   "line": 128,
+   "file": "day30-line128.mp3",
+   "sentence_id": "fr-b1-day30r-128",
+   "fr": "Voilà.",
+   "ar": "كده خلصنا",
+   "bytes": 9792
   }
  ]
 }
